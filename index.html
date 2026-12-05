@@ -50,7 +50,22 @@ body{background:radial-gradient(circle at 20% 10%,#1e1b4b,#020617 70%);color:#e2
 #auction.min{display:none!important}
 
 #propertyDialog{margin:auto;width:min(590px,94vw);max-height:85vh;overflow:auto;border:1px solid #475569;border-radius:16px;background:#101c2d;color:#e2e8f0;padding:0 18px 18px;color-scheme:dark}#propertyDialog::backdrop{background:#020617c9}#propertyDialog header,#propertyDialog h3,#propertyDialog .propLine{display:flex;align-items:center;justify-content:space-between;gap:12px}#propertyDialog header{position:sticky;top:0;padding:14px 0;background:#101c2d;border-bottom:1px solid #344256}#propertyDialog header small{color:#a5b4fc;letter-spacing:.15em;font-weight:700}#propertyDialog h2{font-size:24px;font-weight:800}#propertyDialog button{border:1px solid #485874;border-radius:8px;background:#23324a;padding:6px 10px;font-size:14px;cursor:pointer}#propertyDialog button:hover{background:#354469}#propertyDialog #propSummary{margin:12px 0;font-size:14px;color:#cbd5e1}#propertyDialog section{border:1px solid #334155;border-radius:10px;margin-top:12px;overflow:hidden}#propertyDialog h3{background:#1e293b;padding:9px 12px;border-left:7px solid var(--group);font-weight:700}#propertyDialog h3 span{font-size:12px;text-align:right}#propertyDialog .propLine{padding:8px 12px;border-top:1px solid #334155}#propertyDialog .propLine small{display:block;color:#b7c5d7}#propertyDialog .propMissing{background:#152131;border-top:1px dashed #52657a;padding:10px 12px}#propertyDialog .propMissing h4{font-size:13px;font-weight:700;color:#cbd5e1}#propertyDialog .propMissing li{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:2px 12px;padding-top:5px;font-size:13px}#propertyDialog .propMissing li span{color:#b7c5d7}#propertyDialog .empty{background:#1e293b;border-radius:10px;padding:15px}
-#fxDialog{margin:auto;width:min(900px,96vw);max-height:89vh;overflow:auto;border:1px solid #3d606a;border-radius:18px;background:#101f2b;color:#e6f0f5;padding:clamp(14px,3vw,28px);box-shadow:0 20px 90px #0009;font:15px/1.45 system-ui,sans-serif;color-scheme:dark}#fxDialog::backdrop{background:#020915cc}#fxDialog small{font-size:12px;color:#a3bac4}#fxDialog .fxTop small{letter-spacing:.14em;color:#81d6c5;font-size:10px;font-weight:700}.fxTop,.fxRow,.fxChart>div,.fxOrder,#fxDialog aside button{display:flex;align-items:center;justify-content:space-between;gap:10px}#fxDialog h1{font-size:clamp(24px,4vw,36px);font-weight:780;letter-spacing:-.05em}#fxDialog h2{font-size:23px;font-weight:750;margin:3px 0 10px}#fxDialog h3{font-size:17px;font-weight:700;margin:18px 0 6px}#fxDialog p{color:#b9cbd4;margin:8px 0 14px}#fxDialog button,#fxDialog input{border:1px solid #3b5360;border-radius:8px;padding:7px 10px;background:#1a303c;color:#dbe9ed;cursor:pointer}#fxDialog button.active,#fxDialog button:hover{background:#20463f;border-color:#68b9a8}#fxDialog button:disabled{opacity:.45;cursor:not-allowed}.fxStrip{font-size:13px;border-block:1px solid #2f4651;padding:12px 0;margin:14px 0;color:#b8cbd4}.fxStrip b{color:#b1f2dd}#fxDialog nav{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:18px}.fxGrid{display:grid;grid-template-columns:175px 1fr;gap:20px}#fxDialog aside button{width:100%;margin-bottom:5px;text-align:left;font-size:13px}.fxPrice{font-size:30px;font-weight:bold}.fxPrice em{font:600 14px system-ui}.fxChart,.fxStats>div{background:#152936;border-radius:8px;padding:10px}.fxChart{margin:12px 0}.fxChart>div{color:#b6c7cc;font-size:12px}.fxChart svg{display:block;width:100%;height:112px}.fxStats{display:grid;grid-template-columns:repeat(2,1fr);gap:5px}.fxStats strong,.fxStats small{display:block}.fxOrder{justify-content:flex-start;flex-wrap:wrap;margin:12px 0}.fxOrder input{width:64px}#fxDialog .fxAct{background:#146355;border-color:#338e7c}.fxRow{border-bottom:1px solid #2a414b;padding:8px 0}.fxRow b{text-align:right}.fxRow small{font-weight:400}@media(max-width:600px){.fxGrid{grid-template-columns:1fr;gap:10px}#fxDialog aside{display:flex;overflow-x:auto;gap:4px}#fxDialog aside button{width:auto;white-space:nowrap}.fxRow{font-size:13px}}
+#fxDialog{margin:auto;width:min(900px,96vw);max-height:89vh;overflow:auto;border:1px solid #3d606a;border-radius:18px;background:#101f2b;color:#e6f0f5;padding:clamp(14px,3vw,28px);box-shadow:0 20px 90px #0009;font:15px/1.45 system-ui,sans-serif;color-scheme:dark}#fxDialog::backdrop{background:#020915cc}#fxDialog small{font-size:12px;color:#a3bac4}#fxDialog .fxTop small{letter-spacing:.14em;color:#81d6c5;font-size:10px;font-weight:700}.fxTop,.fxRow,.fxChart>div,.fxOrder,#fxDialog aside button{display:flex;align-items:center;justify-content:space-between;gap:10px}#fxDialog h1{font-size:clamp(24px,4vw,36px);font-weight:780;letter-spacing:-.05em}#fxDialog h2{font-size:23px;font-weight:750;margin:3px 0 10px}#fxDialog h3{font-size:17px;font-weight:700;margin:18px 0 6px}#fxDialog p{color:#b9cbd4;margin:8px 0 14px}#fxDialog button,#fxDialog input{border:1px solid #3b5360;border-radius:8px;padding:7px 10px;background:#1a303c;color:#dbe9ed;cursor:pointer}#fxDialog button.active,#fxDialog button:hover{background:#20463f;border-color:#68b9a8}#fxDialog button:disabled{opacity:.45;cursor:not-allowed}.fxStrip{font-size:13px;border-block:1px solid #2f4651;padding:12px 0;margin:14px 0;color:#b8cbd4}.fxStrip b{color:#b1f2dd}#fxDialog nav{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:18px}.fxGrid{display:grid;grid-template-columns:175px 1fr;gap:20px}#fxDialog aside button{width:100%;margin-bottom:5px;text-align:left;font-size:13px}.fxPrice{font-size:30px;font-weight:bold}.fxPrice em{font:600 14px system-ui}.fxChart,.fxStats>div{background:#152936;border-radius:8px;padding:10px}.fxChart{margin:12px 0}.fxChart>div{color:#b6c7cc;font-size:12px}.fxChart svg{display:block;width:100%;height:112px}.fxStats{display:grid;grid-template-columns:repeat(2,1fr);gap:5px}.fxStats strong,.fxStats small{display:block}.fxOrder{justify-content:flex-start;flex-wrap:wrap;margin:12px 0}.fxOrder input{width:76px}.fxTotals{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:8px 0 12px}.fxTotals>div{background:#152936;border:1px solid #2f4651;border-radius:9px;padding:9px 11px}.fxTotals small{display:block;color:#a3bac4}.fxTotals strong{display:block;margin-top:3px;font-size:17px;color:#b1f2dd}.fxTotals .sell strong{color:#f6d38b}.fxTotals .hint{grid-column:1/-1;font-size:11px;color:#a3bac4;padding:2px 1px}@media(max-width:450px){.fxTotals strong{font-size:15px}}#fxDialog .fxAct{background:#146355;border-color:#338e7c}.fxRow{border-bottom:1px solid #2a414b;padding:8px 0}.fxRow b{text-align:right}.fxRow small{font-weight:400}@media(max-width:600px){.fxGrid{grid-template-columns:1fr;gap:10px}#fxDialog aside{display:flex;overflow-x:auto;gap:4px}#fxDialog aside button{width:auto;white-space:nowrap}.fxRow{font-size:13px}}
+
+/* CEO business mode */
+#ceoMode{min-height:100vh;padding:clamp(14px,3vw,34px);color:#eaf3ff;background:radial-gradient(ellipse at 15% 0%,#143e50 0,transparent 38%),radial-gradient(ellipse at 90% 15%,#29215a 0,transparent 34%),#07111b;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.biz-head{display:flex;justify-content:space-between;gap:16px;align-items:center;max-width:1500px;margin:0 auto 20px}.biz-kicker{font-size:11px;letter-spacing:.2em;color:#55e1c0;font-weight:900}.biz-head h1{font-size:clamp(29px,4vw,46px);font-weight:1000;letter-spacing:-.04em;margin:3px 0}.biz-head p{color:#9bb2c7;margin:0}.biz-head-actions{display:flex;gap:8px;flex-wrap:wrap}.biz-banner{max-width:1500px;margin:0 auto 14px;border:1px solid #24566a;background:#0d2634;border-radius:16px;padding:12px 16px;color:#cdeeea;font-weight:700}.biz-topcards{max-width:1500px;margin:0 auto 18px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.biz-stat{padding:14px 16px;border:1px solid #203a4a;border-radius:15px;background:linear-gradient(140deg,#112537,#0c1927)}.biz-stat small{color:#86a5b8;display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;font-weight:800}.biz-stat b{display:block;font-size:22px;margin-top:3px}.biz-grid{max-width:1500px;margin:auto;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(310px,.8fr);gap:16px;align-items:start}.biz-section-title{display:flex;justify-content:space-between;align-items:end;gap:10px;margin:10px 2px}.biz-section-title span{font-size:10px;letter-spacing:.16em;color:#49d9bc;font-weight:900}.biz-section-title h2{font-size:24px;font-weight:950;margin:0}.biz-legend{font-size:11px;color:#89a5b8}.biz-companies{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:12px}.biz-company{position:relative;overflow:hidden;border:1px solid #294255;background:linear-gradient(155deg,#132637,#0d1724 68%);border-radius:18px;padding:15px;box-shadow:0 10px 25px #0003}.biz-company::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--biz-color)}.biz-company.is-active{border-color:#45d6b8;box-shadow:0 0 0 1px #45d6b855,0 12px 30px #0005}.biz-company h3{font-size:19px;font-weight:950;margin:0}.biz-company .biz-founder{font-size:11px;color:#a1b7c6;margin:2px 0 12px}.biz-company .biz-data{display:grid;grid-template-columns:1fr 1fr;gap:7px}.biz-metric{padding:8px;border-radius:10px;background:#07131dbb}.biz-metric small{display:block;color:#7793a6;font-size:10px}.biz-metric b{font-size:14px}.biz-holdings{margin-top:9px;font-size:11px;color:#bacbd5;line-height:1.55}.biz-staff{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}.biz-chip{font-size:10px;border-radius:20px;padding:4px 7px;background:#162f40;color:#bdece4;border:1px solid #2a5362}.biz-side{display:grid;gap:12px}.biz-panel{border:1px solid #294255;background:linear-gradient(155deg,#132637,#0c1722);border-radius:16px;padding:14px}.biz-panel-title{font-weight:950;margin-bottom:8px}.biz-active{border-color:#37cbb1;background:linear-gradient(150deg,#0e332f,#102334)}.biz-active h3{margin:3px 0 1px;font-size:20px;font-weight:950}.biz-muted{font-size:11px;color:#a2bac5}.biz-action-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:12px}.biz-action{font-weight:800;font-size:12px;text-align:left;padding:9px;border:1px solid #31536a;border-radius:10px;background:#142b3b;color:#e9f5ff;cursor:pointer;transition:.16s}.biz-action:hover{transform:translateY(-1px);border-color:#55dfc1;background:#1a3e4c}.biz-action small{display:block;color:#93b2bf;font-weight:500;margin-top:3px}.biz-action:disabled{opacity:.45;cursor:not-allowed;transform:none}.biz-action.primary{background:#106b62;border-color:#37cbb1}.biz-offer{padding:9px 0;border-top:1px solid #233d4c;font-size:12px}.biz-offer:first-of-type{border-top:0}.biz-offer b{color:#79e4cc}.biz-buyrow{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}.biz-buy{font-size:10px;padding:5px 8px;border-radius:8px;background:#134e4a;color:#dbfff5;border:1px solid #2a9d86;cursor:pointer}.biz-buy:hover{background:#167564}.biz-log{max-height:230px;overflow:auto;font-size:11px;line-height:1.5;color:#abc0cd}.biz-log p{padding:6px 0;border-bottom:1px solid #203544;margin:0}.biz-log p:first-child{color:#d9fff4}.biz-rules{font-size:11px;color:#a8bdca;line-height:1.55}.biz-rules p{margin:7px 0 0}.biz-rules b{color:#dffbf3}.biz-winner{border-color:#e8bc5d;background:linear-gradient(140deg,#45331b,#182333);color:#fff1c8}.biz-negative{color:#ff9b9b}.biz-positive{color:#72e7ba}
+@media(max-width:900px){.biz-grid{grid-template-columns:1fr}.biz-side{grid-template-columns:1fr}.biz-head{align-items:flex-start;flex-direction:column}.biz-topcards{grid-template-columns:1fr 1fr}.biz-topcards .biz-stat:last-child{grid-column:span 2}}
+
+
+.biz-board-wrap{width:100%;max-width:760px;margin:0 auto 18px}.biz-board-label{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 2px 8px;color:#b7ccd7;font-size:12px}.biz-board{position:relative;width:100%;aspect-ratio:1/1;overflow:hidden;border:2px solid #416173;border-radius:20px;background:radial-gradient(circle at 50% 48%,#173a3c,#0d2934 62%,#0a1924);box-shadow:0 15px 40px #0007}.biz-board svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.biz-board-center{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:34%;max-height:35%;overflow:hidden;text-align:center;padding:10px 6px;border:1px solid #367565;border-radius:16px;background:#09201de8;box-shadow:0 8px 24px #0006}.biz-board-center b{display:block;font-size:clamp(11px,2vw,19px);color:#9df2da}.biz-center-dice{display:flex;align-items:center;justify-content:center;gap:10px;margin:7px auto;min-height:2.2em}.biz-center-dice .die{width:2.2em;height:2.2em;background:#fff;color:#111;border-radius:.4em;display:inline-flex;align-items:center;justify-content:center;font-weight:800;box-shadow:0 3px 0 #94a3b8;font-size:clamp(15px,2.1vw,24px);line-height:1}.biz-board-center span{display:block;font-size:clamp(8px,1.2vw,11px);color:#b3c9cd;margin-top:4px}.biz-board-tile{position:absolute;z-index:2;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;overflow:hidden;padding:2px;border:1px solid #a8c8bd;border-radius:7px;background:#e7f0df;color:#172b2a;text-align:center;line-height:1.02;box-shadow:0 2px 5px #0007;cursor:pointer}.biz-board-tile:hover{filter:brightness(1.12);z-index:4}.biz-board-tile.biz-landed{outline:3px solid #f8d05e;z-index:5;box-shadow:0 0 12px #ffe47b}.biz-board-tile.biz-owned{border:2px solid var(--own)}.biz-tile-icon{font-size:clamp(8px,1.1vw,15px)}.biz-tile-name{font-size:clamp(7px,1vw,11px);font-weight:900;max-width:100%;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.biz-tile-cost{font-size:clamp(6px,.68vw,9px);font-weight:800;color:#1a5848}.biz-piece-row{display:flex;gap:1px;position:absolute;bottom:1px;left:50%;transform:translateX(-50%);z-index:3}.biz-piece{font-size:clamp(8px,1vw,13px);line-height:1;text-shadow:0 1px 3px #000}.biz-dice{display:flex;justify-content:center;align-items:center;gap:8px}.biz-dice .die{width:2.2em;height:2.2em;background:#fff;color:#111;border-radius:.4em;display:inline-flex;align-items:center;justify-content:center;font-weight:800;box-shadow:0 3px 0 #94a3b8;font-size:18px;line-height:1}.biz-landing{margin-top:10px;border:1px solid #3a6a70;background:#0d2832;border-radius:12px;padding:10px;font-size:12px}.biz-landing b{color:#abf1d9}.biz-landing-actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.biz-landing-actions button{border:1px solid #55b99a;background:#12594d;color:white;border-radius:8px;padding:6px 9px;font-weight:800;font-size:11px}.biz-landing-actions button:disabled{opacity:.45}.biz-rules p{margin:7px 0 0}
+@media(max-width:700px){.biz-board{border-radius:12px}.biz-board-tile{border-radius:4px;padding:1px}.biz-board-center{width:32%;padding:5px 2px}}
+
+
+@keyframes ceoDiceFlip{0%{transform:rotate(-8deg) scale(.96)}50%{transform:rotate(7deg) scale(1.06)}100%{transform:rotate(-8deg) scale(.96)}}
+.biz-center-dice.rolling .die,.biz-dice.rolling .die,.biz-dice-mini.rolling .die{animation:ceoDiceFlip .13s ease-in-out infinite;font-variant-numeric:tabular-nums}.biz-dice-mini{display:inline-flex;align-items:center;gap:4px;vertical-align:middle;margin-left:7px}.biz-dice-mini .die{width:1.5em;height:1.5em;background:#fff;color:#111;border-radius:.32em;display:inline-flex;align-items:center;justify-content:center;font-weight:800;box-shadow:0 2px 0 #94a3b8;font-size:12px;line-height:1}
+.biz-center-dice.rolling .die:nth-child(2),.biz-dice.rolling .die:nth-child(2),.biz-dice-mini.rolling .die:nth-child(2){animation-delay:.06s}
+
 </style>
 </head>
 <body>
@@ -90,6 +105,7 @@ body{background:radial-gradient(circle at 20% 10%,#1e1b4b,#020617 70%);color:#e2
       <div class="mb-1 text-sm font-bold text-slate-300">Modal awal</div>
       <div class="flex flex-wrap gap-2 mb-3" id="mcount"></div>
       <div id="plist" class="space-y-2"></div>
+      <div id="quickBuildBox" class="mt-3 p-3 rounded-lg border border-emerald-700 bg-emerald-950/30"></div>
     </div>
     <div>
       <h2 class="text-xl font-bold mb-3">3. Aturan Kartu & Energi</h2>
@@ -111,7 +127,29 @@ body{background:radial-gradient(circle at 20% 10%,#1e1b4b,#020617 70%);color:#e2
   </div>
   <button onclick="startGame()" class="btn w-full mt-6 text-xl py-4 bg-gradient-to-r from-amber-500 to-pink-600 hover:brightness-110">🎲 MULAI PERMAINAN</button>
   <button type="button" data-fullscreen onclick="toggleGameFullscreen()" aria-pressed="false" class="btn w-full mt-2 text-xl py-4 bg-indigo-800 hover:bg-indigo-700">⛶ Layar penuh</button>
+  <button onclick="startBusinessGame()" class="btn w-full mt-3 text-xl py-4 bg-gradient-to-r from-emerald-500 to-cyan-600 hover:brightness-110">👔 MULAI MODE CEO · ADU PINTAR BISNIS</button>
+  <p class="text-center text-xs text-slate-400 mt-2">Mode lokal terpisah: bangun perusahaan, kelola karyawan, terbitkan saham, dan investasikan modal. Pemenang ditentukan oleh kekayaan bersih.</p>
 </div>
+
+<!-- CEO BUSINESS MODE -->
+<section id="ceoMode" class="hidden">
+  <header class="biz-head"><div><div class="biz-kicker">NUSANTARA · BUSINESS ARENA</div><h1>👔 CEO Showdown</h1><p>Bangun perusahaan. Atur modal. Bersaing di pasar saham.</p></div><div class="biz-head-actions"><button class="btn bg-slate-700" onclick="toggleGameFullscreen()">⛶ Layar penuh</button><button class="btn bg-rose-800" onclick="bizBackToSetup()">☰ Menu</button></div></header>
+  <div id="bizTileInfoModal" onclick="if(event.target===this)bizCloseTileInfo()" style="display:none;position:fixed;inset:0;z-index:10000;background:#020617cc;align-items:center;justify-content:center;padding:14px">
+    <div style="width:min(560px,100%);max-height:88vh;overflow:auto;border:1px solid #3b6876;border-radius:18px;background:#0d1e2b;color:#eaf3ff;padding:18px;box-shadow:0 24px 80px #000b">
+      <div style="display:flex;justify-content:space-between;gap:12px;align-items:center"><h2 id="bizTileInfoTitle" style="margin:0;font-weight:950;font-size:22px"></h2><button class="biz-action" onclick="bizCloseTileInfo()">✕ Tutup</button></div>
+      <div id="bizTileInfoBody" style="margin-top:12px"></div>
+    </div>
+  </div>
+  <div id="bizMyPropertiesModal" onclick="if(event.target===this)bizCloseMyProperties()" style="display:none;position:fixed;inset:0;z-index:9999;background:#020617cc;align-items:center;justify-content:center;padding:14px">
+    <div style="width:min(760px,100%);max-height:90vh;overflow:auto;border:1px solid #3b6876;border-radius:18px;background:#0d1e2b;color:#eaf3ff;padding:18px;box-shadow:0 24px 80px #000b">
+      <div style="display:flex;justify-content:space-between;gap:12px;align-items:center"><div><div class="biz-kicker">ASET PERUSAHAAN</div><h2 style="margin:0;font-weight:950;font-size:24px">🏘️ Properti Saya</h2></div><button class="biz-action" onclick="bizCloseMyProperties()">✕ Tutup</button></div>
+      <div id="bizMyPropertiesContent" style="margin-top:12px"></div>
+    </div>
+  </div>
+  <div id="bizBanner" class="biz-banner"></div>
+  <div class="biz-topcards" id="bizScoreStrip"></div>
+  <div class="biz-grid"><main><div class="biz-section-title"><div><span>PAPAN & PORTOFOLIO</span><h2>Monopoli CEO</h2></div><div class="biz-legend">🎲 Jelajahi papan · 💵 kelola perusahaan · 📈 investasikan saham</div></div><div id="bizBoard" class="biz-board-wrap"></div><div class="biz-section-title"><div><span>PORTOFOLIO KOMPETITOR</span><h2>Perusahaan di Bursa</h2></div><div class="biz-legend">💵 Kas perusahaan · 📈 Harga saham · 👥 Tim</div></div><div id="bizCompanies" class="biz-companies"></div></main><aside class="biz-side"><div id="bizActive"></div><div id="bizMarket"></div><div class="biz-panel"><div class="biz-panel-title">🗞️ Berita & catatan bisnis</div><div id="bizLog" class="biz-log"></div></div><div class="biz-panel biz-rules"><b>📘 Cara menang</b><p>Setiap CEO bergerak di papan pilihan dan mendapat satu aksi bisnis per ronde. Tanah menjadi aset perusahaan; rumah menambah sewa saat lawan mendarat, sedangkan cabang menghasilkan omzet rutin plus sewa. Pemegang saham dapat menjual kembali saham ke perusahaan penerbit pada harga pasar untuk mencairkan kenaikan nilai.</p><p>Setiap CEO bergerak di papan Monopoli pilihan. Tanah, stasiun, utilitas, dan sewa menjadi aset/arus kas perusahaan: kas perusahaan membayar pembelian dan sewa, lalu menerima sewa saat pesaing mendarat. Tanah dapat dikembangkan menjadi rumah (sewa lebih tinggi hanya ketika lawan mendarat) atau cabang perusahaan (omzet rutin setiap akhir ronde dan sewa lebih tinggi). Saham mencerminkan valuasi perusahaan, termasuk asetnya. Saham dapat dijual kembali ke perusahaan penerbit pada harga pasar (jika kas perusahaan cukup), sehingga kenaikan nilai bisa direalisasikan sebagai uang pribadi. Setelah 8 ronde, kekayaan bersih tertinggi—uang pribadi dan nilai saham, dikurangi utang pribadi—menang; aset perusahaan tercermin pada harga saham.</p></div></aside></div>
+</section>
 
 <!-- GAME -->
 <div id="game" class="hidden p-2 lg:p-3">
@@ -141,7 +179,7 @@ body{background:radial-gradient(circle at 20% 10%,#1e1b4b,#020617 70%);color:#e2
           <button id="bTrade" onclick="openTrade()" class="btn bg-teal-700 hover:bg-teal-600 col-span-2">🤝 Dagang dengan Pemain</button>
           <button id="bSave" onclick="openSave()" class="btn bg-amber-700 hover:bg-amber-600 col-span-2">💾 Simpan Permainan</button>
         </div>
-        <p class="text-[11px] text-slate-400 mt-2">💡 Klik propertimu untuk membangun rumah (perlu 1 set warna lengkap). Klik kartu untuk memakainya. 🚄 Berdiri di stasiun milikmu: bisa naik kereta ke stasiun milikmu yang lain ($50, 1× per giliran, tanpa bonus START).</p>
+        <p class="text-[11px] text-slate-400 mt-2">💡 Klik propertimu untuk membangun rumah (perlu 1 set warna lengkap). Klik kartu untuk memakainya.</p>
       </div>
       <div class="bg-slate-900/80 rounded-xl p-3 border border-slate-700 w-full order-6">
         <div class="flex justify-between items-center mb-2"><b id="handTitle">Kartu Strategi</b><button onclick="openCodex()" class="text-xs bg-slate-700 px-2 py-1 rounded">📚 Kodeks</button></div>
@@ -399,7 +437,6 @@ const BOARDS=[
  {id:'diamond',name:'Permata Martapura',n:40,bg:'#0f766e',desc:'Permata bersegi dengan 40 petak. Kilau permata: semua sewa +10% dan bonus START $250.',mod:{rent:1.1,start:250},rad:'15%',ci:28},
  {id:'crescent',name:'Bulan Sabit Aceh',n:40,bg:'#1d4ed8',desc:'Bulan sabit 40 petak. Cahaya malam: bonus START $250 dan petak Energi memberi +4 energi.',mod:{start:250,energyTile:4},rad:'25%',ci:29},
  {id:'shield',name:'Perisai Dayak Kalimantan',n:40,bg:'#92400e',desc:'Perisai khas Kalimantan dengan 40 petak. Perlindungan dagang: harga properti -10% dan bonus START $250.',mod:{price:0.9,start:250},rad:'20%',ci:30},
- {id:'blossom',name:'Bunga Kamboja Tomohon',n:40,bg:'#be185d',desc:'Bunga 5 kelopak mekar. Semerbak kota bunga: modal awal $1.700, sewa +15%, & petak Energi +4⚡.',mod:{money:1700,rent:1.15,energyTile:4},rad:'36%',ci:31},
 ];
 const DEFMOD={start:200,rent:1,cardTile:1,energyTile:3,tax:1,money:1500,price:1};
 const CITIES=['Sabang','Banda Aceh','Medan','Danau Toba','Padang','Bukittinggi','Pekanbaru','Jambi','Palembang','Bengkulu','Lampung','Belitung','Batam','Serang','Bogor','Bandung','Cirebon','Semarang','Solo','Yogya','Malang','Bromo','Surabaya','Denpasar','Ubud','Mataram','Labuan Bajo','Kupang','Pontianak','Palangka','Banjarmasin','Samarinda','Balikpapan','Manado','Bunaken','Palu','Makassar','Toraja','Kendari','Wakatobi','Gorontalo','Ambon','Ternate','Sorong','Raja Ampat','Manokwari','Jayapura','Merauke'];
@@ -514,20 +551,6 @@ function shapePts(id){
       }
       return P;
     }
-    case 'blossom':{
-      const P2=(r,a)=>[.5+r*Math.cos(a),.5+r*Math.sin(a)];
-      const C=(p0,p1,p2,p3,m)=>{for(let i=1;i<=m;i++){const t=i/m,u=1-t;P.push([u**3*p0[0]+3*u*u*t*p1[0]+3*u*t*t*p2[0]+t**3*p3[0],u**3*p0[1]+3*u*u*t*p1[1]+3*u*t*t*p2[1]+t**3*p3[1]])}};
-      const hs=Math.PI/5,rin=.22,rmid=.38,rtip=.5,wmid=.4,wtip=.32,cr=.075;
-      for(let k=0;k<5;k++){
-        const b=-Math.PI/2+k*2*Math.PI/5,nb=b+2*Math.PI/5,ca=b+hs;
-        const tip=P2(rtip,b),cL=P2(rin,ca-cr),cR=P2(rin,ca+cr),ntip=P2(rtip,nb);
-        if(!k)P.push(tip);
-        C(tip,P2(rtip*1.015,b+wtip),P2(rmid,b+wmid),cL,32);
-        C(cL,P2(rin*.93,ca-cr*.32),P2(rin*.93,ca+cr*.32),cR,10);
-        C(cR,P2(rmid,nb-wmid),P2(rtip*1.015,nb-wtip),ntip,32);
-      }
-      P.pop();return P;
-    }
   }
 }
 // Geser titik awal lemniskat agar petak tidak bertumpuk di persilangan
@@ -594,36 +617,6 @@ function seaRoutesSVG(coords,mini=false){
       `<polygon points="${arr}" fill="#fde047" stroke="#082f49" stroke-width="${mini?.25:.18}"/>`;
   }).join('');
 }
-function blossomSVG(cx,cy,pts,tsize,mini=false){
-  const gx=cx*100,gy=cy*100,gid=mini?'blG_m':'blG_b';
-  let leaves='',petals='',stamens='';
-  for(let k=0;k<5;k++){
-    const la=-Math.PI/2+(k+.5)*2*Math.PI/5,cl=Math.cos(la),sl=Math.sin(la),nx=-sl,ny=cl;
-    const x1=gx+17.5*cl,y1=gy+17.5*sl,x2=gx+43.8*cl,y2=gy+43.8*sl,mx=gx+29*cl,my=gy+29*sl;
-    leaves+=`<polygon points="${x1.toFixed(2)},${y1.toFixed(2)} ${(mx+nx*5.6).toFixed(2)},${(my+ny*5.6).toFixed(2)} ${x2.toFixed(2)},${y2.toFixed(2)} ${(mx-nx*5.6).toFixed(2)},${(my-ny*5.6).toFixed(2)}" fill="#15803d" fill-opacity=".82" stroke="#4ade80" stroke-opacity=".65" stroke-width="${mini?.5:.38}" stroke-linejoin="round"/>`+
-      `<line x1="${x1.toFixed(2)}" y1="${y1.toFixed(2)}" x2="${x2.toFixed(2)}" y2="${y2.toFixed(2)}" stroke="#bbf7d0" stroke-opacity=".45" stroke-width=".32"/>`;
-    const pa=-Math.PI/2+k*2*Math.PI/5,cp=Math.cos(pa),sp=Math.sin(pa),lobe=[];
-    for(let i=0;i<48;i++){
-      const u=i/48*2*Math.PI-Math.PI,tn=(1+Math.cos(u))/2,px=3.2+42.2*(tn**.7),py=19.2*Math.sin(u)*(tn**.56);
-      lobe.push(`${(gx+px*cp-py*sp).toFixed(2)},${(gy+px*sp+py*cp).toFixed(2)}`);
-    }
-    petals+=`<polygon points="${lobe.join(' ')}" fill="url(#${gid})" fill-opacity=".88" stroke="#fbcfe8" stroke-opacity=".55" stroke-width="${mini?.5:.38}" stroke-linejoin="round"/>`;
-    if(!mini){
-      [-.21,0,.21].forEach(va=>{
-        petals+=`<line x1="${(gx+10*Math.cos(pa+va*.4)).toFixed(2)}" y1="${(gy+10*Math.sin(pa+va*.4)).toFixed(2)}" x2="${(gx+33.5*Math.cos(pa+va)).toFixed(2)}" y2="${(gy+33.5*Math.sin(pa+va)).toFixed(2)}" stroke="#fce7f3" stroke-opacity=".28" stroke-width=".35" stroke-linecap="round"/>`;
-      });
-    }
-  }
-  for(let k=0;k<10;k++){
-    const sa=-Math.PI/2+k*Math.PI/5,rs=k%2?13.2:15.8,sx=gx+rs*Math.cos(sa),sy=gy+rs*Math.sin(sa);
-    stamens+=`<line x1="${(gx+6.8*Math.cos(sa)).toFixed(2)}" y1="${(gy+6.8*Math.sin(sa)).toFixed(2)}" x2="${sx.toFixed(2)}" y2="${sy.toFixed(2)}" stroke="#fde047" stroke-opacity=".65" stroke-width="${mini?.5:.38}"/>`+
-      `<circle cx="${sx.toFixed(2)}" cy="${sy.toFixed(2)}" r="${k%2?.72:1.02}" fill="#fef08a" stroke="#f59e0b" stroke-width=".25"/>`;
-  }
-  const defs=`<defs><radialGradient id="${gid}" cx="${gx.toFixed(2)}" cy="${gy.toFixed(2)}" r="48" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fde047"/><stop offset=".24" stop-color="#fb7185"/><stop offset=".68" stop-color="#db2777"/><stop offset="1" stop-color="#9d174d"/></radialGradient></defs>`;
-  const cushion=`<polygon points="${pts}" fill="url(#${gid})" fill-opacity=".5" stroke="#be185d" stroke-opacity=".75" stroke-width="${tsize*100*1.08}" stroke-linejoin="round"/>`;
-  const core=`<circle cx="${gx}" cy="${gy}" r="16.2" fill="#fde047" fill-opacity=".16" stroke="#fef08a" stroke-opacity=".35" stroke-width=".4"/>${stamens}<circle cx="${gx}" cy="${gy}" r="11" fill="#500724" fill-opacity=".68" stroke="#f9a8d4" stroke-opacity=".48" stroke-width=".45"/>`;
-  return defs+leaves+cushion+petals+(mini?'':`<polygon points="${pts}" fill="none" stroke="#fef08a" stroke-opacity=".55" stroke-width=".4" stroke-dasharray="1.1 .9"/>`)+core;
-}
 function layout(id,n){
   if(id==='shell')return layoutFromPts(shapePts(id),n,[.5,.48]);
   if(id==='crown')return layoutFromPts(shapePts(id),n,[.5,.57]);
@@ -633,7 +626,6 @@ function layout(id,n){
   if(id==='volcano')return layoutFromPts(shapePts(id),n,[.5,.68]);
   if(id==='mushroom')return layoutFromPts(shapePts(id),n,[.5,.35]);
   if(id==='crescent')return layoutFromPts(shapePts(id),n,[-.72,0]);
-  if(id==='blossom'){const r=layoutFromPts(shapePts('blossom'),n,[.5,.5]);r.size=.075;return r}
   if(id==='islands')return islandsLayout();
   if(id==='orbit')return orbitLayout();
   if(id==='infinity')return infinityLayout(n);
@@ -689,7 +681,7 @@ function buildTiles(board,bi){
     t.group=Math.floor(k*Gn/P);t.color=GCOL[t.group%GCOL.length];
     t.price=r10((60+k/(P-1)*340)*mod.price);t.rent=Math.round(t.price*0.08+2);t.hc=r10(t.price*0.5);
   });
-  tiles.forEach(t=>{t.owner=null;t.houses=0;t.trap=false;t.disc=0;t.fort=0;t.snare=null});
+  tiles.forEach(t=>{t.owner=null;t.houses=0;t.landLevel=0;t.trap=false;t.disc=0;t.fort=0;t.snare=null});
   return {tiles,mod,jail:q};
 }
 function shuffleTiles(tiles){
@@ -777,7 +769,7 @@ function olShowLobby(){
   el.innerHTML=`<div class="flex flex-wrap items-center gap-3"><div>Kode room: <b class="text-3xl tracking-widest text-amber-300">${ONL.code}</b></div>
     <button onclick="olCopy()" class="btn bg-slate-700 hover:bg-slate-600 !py-1 text-sm">📋 Salin Link</button>
     <button onclick="olClose()" class="btn bg-red-700 hover:bg-red-600 !py-1 text-sm">❌ Tutup Room</button></div>
-    <div class="text-xs text-slate-400 mt-1">Bagikan kode/link ke teman. Pemain online mengisi kursi (Pemain 2, 3, …); kursi kosong menjadi bot. Atur papan lalu klik MULAI PERMAINAN.</div>`;
+    <div class="text-xs text-slate-400 mt-1">Bagikan kode/link ke teman. Pemain online mengisi kursi (Pemain 2, 3, …); kursi kosong menjadi bot. Atur papan lalu pilih MULAI PERMAINAN atau MULAI MODE CEO. Chat tersedia lewat tombol 💬.</div>`;
 }
 function olCopy(){const l=location.href.split('#')[0]+'#room='+ONL.code;if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(l).then(()=>toastL('📋 Link room disalin'),()=>window.prompt('Salin link:',l));else window.prompt('Salin link:',l)}
 function olClose(){if(!confirm('Tutup room? Semua pemain online akan terputus.'))return;olSendAll({t:'closed',reason:'Host menutup room.'});setTimeout(olTeardown,300)}
@@ -791,7 +783,7 @@ function olSeatBtn(p,i){
 function olKick(i){const c=ONL.conns[i];if(c){olSafe(c,{t:'closed',reason:'Kamu dikeluarkan oleh host.'});delete ONL.conns[i];setTimeout(()=>{try{c.close()}catch(e){}},400)}delete ONL.tok[i];setupP[i]={name:'Pemain '+(i+1),bot:true};renderSetup()}
 function olLobbyBroadcast(){
   if(!ONL.on||!ONL.host||G)return;
-  olSendAll({t:'lobby',code:ONL.code,board:BOARDS[selBoard].name,mode:boardModes[selBoard],seats:setupP.slice(0,nPlayers).map((s,i)=>({n:s.name,r:i===0||!!s.remote,h:i===0,c:PCOL[i],k:PTOK[i]}))});
+  olSendAll({t:'lobby',code:ONL.code,board:BOARDS[selBoard].name,mode:boardModes[selBoard],quickBuild, seats:setupP.slice(0,nPlayers).map((s,i)=>({n:s.name,r:i===0||!!s.remote,h:i===0,c:PCOL[i],k:PTOK[i]}))});
 }
 
 /* ---------- Host: koneksi masuk ---------- */
@@ -807,6 +799,7 @@ function olHostData(c,m){
   if(!m||typeof m!=='object')return;
   if(m.t==='join'){olHandleJoin(c,m);return}
   if(m.t==='chat'){const cs=olSeatOf(c);if(cs!=null)olChatHost(cs,m.m);return}
+  if(m.t==='biz-action'){bizHostAction(c,m);return}
   const s=olSeatOf(c);if(s!=null)olAction(s,m);
 }
 function olHandleJoin(c,m){
@@ -817,11 +810,12 @@ function olHandleJoin(c,m){
     const s=+seat;
     if(ONL.conns[s]&&ONL.conns[s]!==c){const o=ONL.conns[s];delete ONL.conns[s];try{o.close()}catch(e){}}
     ONL.conns[s]=c;olSafe(c,{t:'welcome',me:s,code:ONL.code});olChatHistTo(c);
-    if(G&&G.players[s]){const p=G.players[s];if(!G.over&&!p.bankrupt){p.isBot=false;p.remote=true;p.dc=false;log(`🔌 ${p.name} tersambung kembali.`)}olSendStart(s);render()}
+    if(BIZ&&BIZ.online&&BIZ.host&&BIZ.players[s]){const bp=BIZ.players[s];bp.isBot=false;bp.remote=true;bizLog(`🔌 ${bp.name} tersambung kembali.`);olSendBizStart(s);bizRender()}
+    else if(G&&G.players[s]){const p=G.players[s];if(!G.over&&!p.bankrupt){p.isBot=false;p.remote=true;p.dc=false;log(`🔌 ${p.name} tersambung kembali.`)}olSendStart(s);render()}
     else olLobbyBroadcast();
     return;
   }
-  if(G){olReject(c,'Permainan sudah berjalan. Tunggu host membuat room baru.');return}
+  if(G||BIZ?.online){olReject(c,'Permainan sudah berjalan. Tunggu host membuat room baru.');return}
   let s=setupP.findIndex((x,i)=>i>0&&i<nPlayers&&x.bot&&!x.remote);
   if(s<0&&nPlayers<6){nPlayers++;s=nPlayers-1}
   if(s<0){olReject(c,'Room penuh (maksimal 6 pemain).');return}
@@ -836,7 +830,8 @@ function olConnClosed(c){
   if(G){
     const p=G.players[s];
     if(p&&!p.bankrupt&&!G.over){p.isBot=true;p.remote=false;p.dc=true;log(`🔌 ${p.name} terputus — digantikan bot sampai tersambung kembali.`);toast(`🔌 ${p.name} terputus`,'#ef4444');render()}
-  }else{delete ONL.tok[s];setupP[s]={name:'Pemain '+(s+1),bot:true};renderSetup()}
+  }else if(BIZ&&BIZ.online&&BIZ.host){const p=BIZ.players[s];if(p){p.isBot=true;p.remote=false;bizLog(`🔌 ${p.name} terputus — AI mengambil alih sementara.`);bizRender()}}
+  else{delete ONL.tok[s];setupP[s]={name:'Pemain '+(s+1),bot:true};renderSetup()}
 }
 
 /* ---------- Host: aksi dari pemain remote ---------- */
@@ -851,7 +846,7 @@ function olAction(s,m){
     case 'bail':if(cp()===p)payBail();break;
     case 'train':if(cp()===p&&!G.busy&&!G.sel)doTrain();break;
     case 'card':if(((cp()===p&&!G.busy)||aucIn(p))&&!G.sel){const c=p.hand.find(x=>x.uid===m.uid);if(c)useCard(p,c).catch(()=>{})}break;
-    case 'tile':if((cp()===p&&!G.busy)||aucIn(p)){const t=G.tiles[m.i];if(t&&['build','sell','redeem','mortgage'].includes(m.op)&&!(aucIn(p)&&['build','redeem'].includes(m.op))){applyTileOp(p,t,m.op);render()}}break;
+    case 'tile':if((cp()===p&&!G.busy)||aucIn(p)){const t=G.tiles[m.i];if(t&&['build','upgrade','downgradeLand','sell','redeem','mortgage'].includes(m.op)&&!(aucIn(p)&&['build','upgrade','downgradeLand','redeem'].includes(m.op))){applyTileOp(p,t,m.op);render()}}break;
     case 'trade':if(cp()===p&&!G.busy&&['pre','post','jail'].includes(G.phase))olRemoteTrade(p,m);break;
   }
 }
@@ -884,9 +879,9 @@ function olAuc(A){
 }
 
 /* ---------- Host: sinkronisasi status ---------- */
-function olStatic(){return{board:G.board,tiles:G.tiles,mod:G.mod,jailIdx:G.jailIdx,coords:G.coords,tsize:G.tsize,tw:G.tw,th:G.th,jumps:G.jumps,rings:G.rings,islands:G.islands,cc:G.cc,modHTML:ONL.modHTML}}
+function olStatic(){return{board:G.board,tiles:G.tiles,mod:G.mod,jailIdx:G.jailIdx,coords:G.coords,tsize:G.tsize,tw:G.tw,th:G.th,jumps:G.jumps,rings:G.rings,islands:G.islands,cc:G.cc,quickBuild:!!G.quickBuild,modHTML:ONL.modHTML}}
 function olDyn(pid){return{market:G.market,cur:G.cur,round:G.round,phase:G.phase,busy:G.busy,doubles:G.doubles,lastRoll:G.lastRoll,over:G.over,dice:G.dice,ai:G.aucIds||[],sd:G.speedDie?1:0,df:dvCustom(),hm:HAND_MAX,sf:G.sdFace==null?-1:G.sdFace,pot:G.pot||0,holiday:G.holiday||0,log:G.log.slice(0,40),
-  tl:G.tiles.map(t=>[t.owner==null?null:t.owner,t.houses||0,t.mort?1:0,t.trap?1:0,t.disc||0,t.fort||0,t.snare==null?null:t.snare]),
+  tl:G.tiles.map(t=>[t.owner==null?null:t.owner,t.houses||0,t.mort?1:0,t.trap?1:0,t.disc||0,t.fort||0,t.snare==null?null:t.snare,t.landLevel||0]),
   players:G.players.map(p=>Object.assign({},p,{hand:p.id===pid?p.hand:p.hand.map(()=>0)}))}}
 function olSendStart(s){olSafe(ONL.conns[s],{t:'start',me:s,s:olStatic(),d:olDyn(s)})}
 function olSnapAll(){if(!G)return;Object.keys(ONL.conns).forEach(k=>olSafe(ONL.conns[k],{t:'snap',d:olDyn(+k)}))}
@@ -962,6 +957,8 @@ function olClientData(m){
     case 'lobby':olClientLobby(m);break;
     case 'start':olClientStart(m);break;
     case 'snap':if(G)olApply(m.d);break;
+    case 'biz-start':bizClientStart(m);break;
+    case 'biz-snap':bizClientApply(m.s);break;
     case 'ask':olClientAsk(m);break;
     case 'askcancel':$('#modal').classList.add('hidden');if(G&&G.sel){G.sel=null;render()}break;
     case 'auc':olClientAuc(m.A);break;
@@ -973,20 +970,21 @@ function olClientData(m){
       else{toastL(`❌ ${olEsc(m.b)} menolak. ${olEsc(m.msg||'')}`,'#ef4444');if(TR){$('#trade').classList.remove('hidden');renderTrade()}}
       break;
     case 'over':modal({title:'🏆 PERMAINAN SELESAI',html:`<div class="text-center py-4"><div class="text-6xl">${m.w.token}</div><div class="text-2xl font-black mt-2" style="color:${m.w.color}">${olEsc(m.w.name)} MENANG!</div><p class="mt-2">Kekayaan: ${fmt(m.w.nw)}</p></div>`,buttons:[{label:'Keluar',value:1,cls:'bg-emerald-600'}]}).then(()=>location.reload());break;
-    case 'reject':case 'closed':{const msg=m.reason||'Ditolak oleh room.';if(G){olFail(ONL.sid,msg);ONL.code=''}else{olTeardown();olBusy(false,msg,true)}break}
+    case 'reject':case 'closed':{const msg=m.reason||'Ditolak oleh room.';if(G){olFail(ONL.sid,msg);ONL.code=''}else{const wasBiz=!!BIZ?.online;olTeardown();if(wasBiz){BIZ=null;$('#ceoMode').classList.add('hidden');$('#setup').classList.remove('hidden')}olBusy(false,msg,true)}break}
   }
 }
 function olClientLobby(m){
   const el=$('#olLobby');el.classList.remove('hidden');
   el.innerHTML=`<div>Room <b class="text-2xl tracking-widest text-amber-300">${m.code}</b> • Papan: <b>${olEsc(m.board)}</b> (${m.mode==='acak'?'🔀 Acak':'📐 Standar'})</div>
     <div class="mt-1 space-y-1">${m.seats.map(s=>`<div class="flex items-center gap-2"><span class="w-7 h-7 rounded-full flex items-center justify-center" style="background:${s.c}">${s.k}</span><b>${olEsc(s.n)}</b> ${s.h?'👑 Host':s.r?'🌐':'🤖 Bot'}</div>`).join('')}</div>
-    <div class="text-xs text-amber-300 mt-2">⏳ Menunggu host memulai permainan…</div>
+    <div class="text-xs text-amber-300 mt-2">${m.quickBuild?'🏗️ Bangun Cepat aktif · maks. 3 aksi pembangunan/giliran':'🏗️ Bangun Cepat nonaktif'}</div>
+    <div class="text-xs text-amber-300 mt-1">⏳ Menunggu host memulai permainan…</div>
     <button onclick="olLeave()" class="btn bg-red-700 hover:bg-red-600 !py-1 text-sm mt-2">Keluar Room</button>`;
   olSetupVisible(false);olBusy(true,'');
 }
 function olClientStart(m){
   const s=m.s,d=m.d;
-  G={board:s.board,tiles:s.tiles,mod:s.mod,jailIdx:s.jailIdx,coords:s.coords,tsize:s.tsize,tw:s.tw,th:s.th,jumps:s.jumps||[],rings:s.rings,islands:s.islands,cc:s.cc,cur:0,round:1,phase:'pre',busy:false,doubles:0,lastRoll:7,pot:d.pot||0,log:[],sel:null,over:false,dice:[1,1],dcustom:d.df,speedDie:!!d.sd,sdFace:null,players:d.players};
+  G={board:s.board,tiles:s.tiles,mod:s.mod,jailIdx:s.jailIdx,coords:s.coords,tsize:s.tsize,tw:s.tw,th:s.th,jumps:s.jumps||[],rings:s.rings,islands:s.islands,cc:s.cc,cur:0,round:1,phase:'pre',busy:false,doubles:0,lastRoll:7,pot:d.pot||0,log:[],sel:null,over:false,dice:[1,1],dcustom:d.df,speedDie:!!d.sd,quickBuild:!!s.quickBuild,sdFace:null,players:d.players};
   ONL.me=m.me;$('#olLobby').classList.add('hidden');$('#setup').classList.add('hidden');$('#game').classList.remove('hidden');
   buildBoardDOM();$('#modInfo').innerHTML=s.modHTML||'';olApply(d);
 }
@@ -994,7 +992,7 @@ function olApply(d){
   G.market=d.market;if(d.hm)HAND_MAX=d.hm;
   Object.assign(G,{cur:d.cur,round:d.round,phase:d.phase,doubles:d.doubles,lastRoll:d.lastRoll,over:d.over,dice:d.dice,dcustom:d.df,speedDie:!!d.sd,sdFace:d.sf>=0?d.sf:null,aucIds:d.ai&&d.ai.length?d.ai:null,pot:d.pot||0,holiday:d.holiday||0,log:d.log});
   G.busy=!!d.busy||!!TR;
-  d.tl.forEach((a,i)=>{const t=G.tiles[i];if(!t)return;t.owner=a[0];t.houses=a[1];t.mort=!!a[2];t.trap=!!a[3];t.disc=a[4];t.fort=a[5];t.snare=a[6]==null?null:a[6]});
+  d.tl.forEach((a,i)=>{const t=G.tiles[i];if(!t)return;t.owner=a[0];t.houses=a[1];t.mort=!!a[2];t.trap=!!a[3];t.disc=a[4];t.fort=a[5];t.snare=a[6]==null?null:a[6];t.landLevel=a[7]??0});
   d.players.forEach((pd,i)=>{if(G.players[i])Object.assign(G.players[i],pd);else G.players[i]=pd});
   render();renderTokens();renderLog();
 }
@@ -1058,7 +1056,7 @@ function toast(m,c){toastL(m,c);if(ONL.on&&ONL.host)olSendAll({t:'toast',m,c})}
 {const m=(location.hash||'').match(/room=([A-Za-z0-9]{5})/);if(m)$('#olCode').value=m[1].toUpperCase()}
 
 /* ================= SETUP UI ================= */
-let selBoard=0,nPlayers=4,startMoney=0,speedDie=false,handLimit=7,energyLimit=10; /* 0 = ikut papan */
+let selBoard=0,nPlayers=4,startMoney=0,speedDie=false,handLimit=7,energyLimit=10,quickBuild=false; /* 0 = ikut papan */
 const boardModes=BOARDS.map(()=>'standar'),RANDT=BOARDS.map(()=>null);
 const PCOL=['#ef4444','#3b82f6','#22c55e','#eab308','#a855f7','#f97316'];
 const PTOK=['🚗','🎩','🐕','🚢','✈️','🚀'];
@@ -1139,7 +1137,7 @@ function renderSetup(){renderDV();renderSD();renderLim();renderSaves();
   $('#boardList').innerHTML=BOARDS.map((b,i)=>{
     const {coords,size,tw,th,islands,cc}=layout(b.id,b.n);const w=tw||size,h=th||size;
     const outline=coords.map(c=>`${c.x*100},${c.y*100}`).join(' ');
-    const path=b.id==='blossom'?blossomSVG(cc?cc.x:.5,cc?cc.y:.5,outline,size,true):b.id==='islands'?islands.map(g=>`<polygon points="${g.pts}" fill="#14b8a6" fill-opacity=".24" stroke="#2dd4bf" stroke-opacity=".32" stroke-width="${size*100*1.48}" stroke-linejoin="round"/><polygon points="${g.pts}" fill="#15803d" fill-opacity=".92" stroke="#fde68a" stroke-opacity=".78" stroke-width="${size*100*1.08}" stroke-linejoin="round"/>`).join('')+seaRoutesSVG(coords,true):b.id==='orbit'?`<polygon points="${outline}" fill="none" stroke="#a78bfa" stroke-width=".6"/><circle cx="50" cy="50" r="11" fill="#4c1d95" stroke="#a78bfa" stroke-width=".5"/>`:b.id==='gear'?`<polygon points="${outline}" fill="${b.bg}" fill-opacity=".45" stroke="#94a3b8" stroke-opacity=".6" stroke-width="${size*100*1.05}" stroke-linejoin="round"/><circle cx="50" cy="50" r="18" fill="none" stroke="#fbbf24" stroke-opacity=".55" stroke-width="1.3" stroke-dasharray="3 2"/><circle cx="50" cy="50" r="9.5" fill="#0f172a" stroke="#94a3b8" stroke-width="1"/>`:(b.id==='sun'||b.id==='ice'||b.id==='shield'||b.id==='crescent'||b.id==='diamond'||b.id==='cloud'||b.id==='mushroom'||b.id==='volcano'||b.id==='turtle'||b.id==='fish'||b.id==='butterfly'||b.id==='crown'||b.id==='shell'?`<polygon points="${outline}" fill="${b.bg}" fill-opacity=".35" stroke="${b.bg}" stroke-width="${size*100*1.05}" stroke-linejoin="round"/>`:'');
+    const path=b.id==='islands'?islands.map(g=>`<polygon points="${g.pts}" fill="#14b8a6" fill-opacity=".24" stroke="#2dd4bf" stroke-opacity=".32" stroke-width="${size*100*1.48}" stroke-linejoin="round"/><polygon points="${g.pts}" fill="#15803d" fill-opacity=".92" stroke="#fde68a" stroke-opacity=".78" stroke-width="${size*100*1.08}" stroke-linejoin="round"/>`).join('')+seaRoutesSVG(coords,true):b.id==='orbit'?`<polygon points="${outline}" fill="none" stroke="#a78bfa" stroke-width=".6"/><circle cx="50" cy="50" r="11" fill="#4c1d95" stroke="#a78bfa" stroke-width=".5"/>`:b.id==='gear'?`<polygon points="${outline}" fill="${b.bg}" fill-opacity=".45" stroke="#94a3b8" stroke-opacity=".6" stroke-width="${size*100*1.05}" stroke-linejoin="round"/><circle cx="50" cy="50" r="18" fill="none" stroke="#fbbf24" stroke-opacity=".55" stroke-width="1.3" stroke-dasharray="3 2"/><circle cx="50" cy="50" r="9.5" fill="#0f172a" stroke="#94a3b8" stroke-width="1"/>`:(b.id==='sun'||b.id==='ice'||b.id==='shield'||b.id==='crescent'||b.id==='diamond'||b.id==='cloud'||b.id==='mushroom'||b.id==='volcano'||b.id==='turtle'||b.id==='fish'||b.id==='butterfly'||b.id==='crown'||b.id==='shell'?`<polygon points="${outline}" fill="${b.bg}" fill-opacity=".35" stroke="${b.bg}" stroke-width="${size*100*1.05}" stroke-linejoin="round"/>`:'');
     const tl=makeBoardTiles(i).tiles,acak=boardModes[i]==='acak';
     const dots=path+coords.map((c,j)=>{const t=tl[j];return `<rect x="${(c.x-w/2)*100}" y="${(c.y-h/2)*100}" width="${w*100}" height="${h*100}" rx="${size*30}" fill="${t.type==='prop'?t.color:TCOL[t.type]}" stroke="#fff" stroke-width="${t.type==='start'?.8:.15}"><title>${t.name}</title></rect>`}).join('');
     return `<div onclick="selBoard=${i};renderSetup()" class="boardopt ${i===selBoard?'sel':''} cursor-pointer rounded-xl p-3 border border-slate-700 hover:border-slate-400 flex flex-col" style="background:linear-gradient(160deg,${b.bg},#0f172a)">
@@ -1155,6 +1153,7 @@ function renderSetup(){renderDV();renderSD();renderLim();renderSaves();
     .map(([n,c])=>`<span class="flex items-center gap-1"><span class="w-3 h-3 rounded-sm inline-block border border-white/40" style="background:${c}"></span>${n}</span>`).join('');
   $('#mcount').innerHTML=[0,1000,1500,2000,2500,3000,3500,4000,4500,5000].map(v=>`<button onclick="startMoney=${v};renderSetup()" class="btn text-sm ${v===startMoney?'bg-emerald-600':'bg-slate-700'}">${v?'$'+v.toLocaleString('id-ID'):'Sesuai papan'}</button>`).join('');
   $('#pcount').innerHTML=[2,3,4,5,6].map(k=>`<button onclick="olSetN(${k})" class="btn ${k===nPlayers?'bg-indigo-600':'bg-slate-700'}">${k} Pemain</button>`).join('');
+  $('#quickBuildBox').innerHTML=`<div class="flex flex-wrap items-center justify-between gap-2"><div><b>🏗️ Bangun Cepat · Mode Klasik</b><div class="text-xs text-slate-300 mt-1">${quickBuild?'Aktif: tanah mulai level 0, maksimal level 3. Level 2 membuka rumah dan tiap level menaikkan sewa. Maksimal 3 rumah per giliran; upgrade tanah tidak memakai batas ini.':'Nonaktif: aturan bangun standar.'}</div></div><button onclick="quickBuild=!quickBuild;renderSetup()" class="btn text-sm ${quickBuild?'bg-emerald-600':'bg-slate-700'}">${quickBuild?'✅ Aktif':'⬜ Nonaktif'}</button></div>`;
   $('#plist').innerHTML=setupP.slice(0,nPlayers).map((p,i)=>`<div class="flex gap-2 items-center bg-slate-900/70 p-2 rounded-lg border border-slate-700">
     <span class="w-9 h-9 rounded-full flex items-center justify-center text-lg" style="background:${PCOL[i]}">${PTOK[i]}</span>
     <input value="${p.name}" oninput="setupP[${i}].name=this.value;olLobbyBroadcast()" ${p.remote?'disabled':''} class="flex-1 bg-slate-800 rounded px-2 py-1">
@@ -1209,18 +1208,18 @@ function opps(p){return G.players.filter(o=>o!==p&&!o.bankrupt)}
 function log(m){G.log.unshift(m);if(G.log.length>120)G.log.pop();renderLog()}
 function ownsGroup(pid,g){return G.tiles.filter(t=>t.type==='prop'&&t.group===g).every(t=>t.owner===pid)}
 function owned(p){return G.tiles.filter(t=>t.owner===p.id)}
-function netWorth(p){return p.money+fxValue(p)+owned(p).reduce((s,t)=>s+t.price+(t.houses||0)*(t.hc||0),0)}
+function netWorth(p){return p.money+fxValue(p)+owned(p).reduce((s,t)=>s+t.price+(t.houses||0)*(t.hc||0)+(G.quickBuild?(t.landLevel||0)*(t.hc||0):0),0)}
 const buyable=t=>['prop','station','util'].includes(t.type);
 function nextFreeProp(p){const n=G.tiles.length;for(let s=1;s<n;s++){const t=G.tiles[(p.pos+s)%n];if(buyable(t)&&t.owner==null&&!t.mort)return s}return 0}
 
 function startGame(){
   const b=BOARDS[selBoard];const {tiles,mod,jail}=makeBoardTiles(selBoard);if(startMoney)mod.money=startMoney;HAND_MAX=handLimit;const LY=layout(b.id,b.n);const {coords,size}=LY;
-  G={board:b,tiles,mod,jailIdx:jail,coords,tsize:size,tw:LY.tw,th:LY.th,jumps:LY.jumps||[],rings:LY.rings,islands:LY.islands,cc:LY.cc,cur:0,round:1,phase:'pre',busy:false,doubles:0,lastRoll:7,pot:0,log:[],sel:null,over:false,dice:[1,1],dcustom:diceCustom.slice(),speedDie:speedDie,sdFace:null,
-    players:setupP.slice(0,nPlayers).map((s,i)=>({id:i,name:s.name||('Pemain '+(i+1)),isBot:ONL.on?(i!==0&&!s.remote):s.bot,remote:!!s.remote,color:PCOL[i],token:PTOK[i],money:mod.money,pos:0,energy:10,maxE:energyLimit,hand:[],turns:0,inJail:false,jailTurns:0,bankrupt:false,
+  G={board:b,tiles,mod,jailIdx:jail,coords,tsize:size,tw:LY.tw,th:LY.th,jumps:LY.jumps||[],rings:LY.rings,islands:LY.islands,cc:LY.cc,cur:0,round:1,phase:'pre',busy:false,doubles:0,lastRoll:7,pot:0,log:[],sel:null,over:false,dice:[1,1],dcustom:diceCustom.slice(),speedDie:speedDie,quickBuild:!!quickBuild,sdFace:null,
+    players:setupP.slice(0,nPlayers).map((s,i)=>({id:i,name:s.name||('Pemain '+(i+1)),isBot:ONL.on?(i!==0&&!s.remote):s.bot,remote:!!s.remote,color:PCOL[i],token:PTOK[i],money:mod.money,pos:0,energy:10,maxE:energyLimit,hand:[],turns:0,buildActions:0,inJail:false,jailTurns:0,bankrupt:false,
       st:{shield:0,boost:1,boostTurns:0,frozen:0,discount:0,dice:null,jailImmune:0,taxImmune:0,extra:false,cashback:false,startx2:false,vip:{},train:false,reactor:0,loan:null,bomb:0,silence:0,broker:0,fbuy:0,fbExtra:0,fbBlock:0}}))};
   $('#setup').classList.add('hidden');$('#game').classList.remove('hidden');
   buildBoardDOM();
-  $('#modInfo').innerHTML=`<b>🗺️ ${b.name}</b> <span class="px-1 rounded ${boardModes[selBoard]==='acak'?'bg-fuchsia-700':'bg-slate-700'}">${boardModes[selBoard]==='acak'?'🔀 Acak':'📐 Standar'}</span><br>${b.desc}<br>${b.id==='orbit'?'<span class="text-purple-300">Jalur: Orbit Luar (26) → Orbit Tengah (20) → Orbit Dalam (14) → kembali ke START.</span><br>':''}${b.id==='islands'?'<span class="text-sky-300">⛵ Rute: Waigeo (12) → Batanta (12) → Misool (12) → Salawati (12) → kembali ke START.</span><br>':''}<span class="text-slate-400">START +${fmt(mod.start)} • Petak Energi +${mod.energyTile} • Petak Kartu ×${mod.cardTile}</span>${speedDie?'<br><span class="text-fuchsia-300">⚡ Speed Die aktif</span>':''}<br><span class="text-amber-300">🃏 Batas kartu: ${lim(handLimit)} • ⚡ Batas energi: ${lim(energyLimit)}</span>`;
+  $('#modInfo').innerHTML=`<b>🗺️ ${b.name}</b> <span class="px-1 rounded ${boardModes[selBoard]==='acak'?'bg-fuchsia-700':'bg-slate-700'}">${boardModes[selBoard]==='acak'?'🔀 Acak':'📐 Standar'}</span><br>${b.desc}<br>${b.id==='orbit'?'<span class="text-purple-300">Jalur: Orbit Luar (26) → Orbit Tengah (20) → Orbit Dalam (14) → kembali ke START.</span><br>':''}${b.id==='islands'?'<span class="text-sky-300">⛵ Rute: Waigeo (12) → Batanta (12) → Misool (12) → Salawati (12) → kembali ke START.</span><br>':''}<span class="text-slate-400">START +${fmt(mod.start)} • Petak Energi +${mod.energyTile} • Petak Kartu ×${mod.cardTile}</span>${speedDie?'<br><span class="text-fuchsia-300">⚡ Speed Die aktif</span>':''}${G.quickBuild?'<br><span class="text-emerald-300">🏗️ Bangun Cepat: tanah level 0–3; level 2 membuka rumah dan tiap level menaikkan sewa. Maks. 3 rumah/giliran; upgrade tanah tidak dihitung.</span>':''}<br><span class="text-amber-300">🃏 Batas kartu: ${lim(handLimit)} • ⚡ Batas energi: ${lim(energyLimit)}</span>`;
   $('#modInfo').innerHTML+=`<br><span class="text-sky-300">🎲 Dadu Custom: ${G.dcustom.join(' · ')}</span>`;
   fxInit();if(ONL.on)olHostStart();
   log(`🎮 Permainan dimulai di papan <b>${b.name}</b>!`);
@@ -1283,7 +1282,7 @@ function renderSaves(){
 /* ================= BOARD RENDER ================= */
 function buildBoardDOM(){
   const bd=$('#board');const pts=G.coords.map(c=>`${c.x*100},${c.y*100}`).join(' ');
-  const isOrbit=G.board.id==='orbit',isIsl=G.board.id==='islands',isBlos=G.board.id==='blossom',isInf=G.board.id==='infinity',isKey=G.board.id==='key',isHg=G.board.id==='hourglass',isFan=G.board.id==='fan',isMill=G.board.id==='windmill',isSun=G.board.id==='sun',isIce=G.board.id==='ice',isGear=G.board.id==='gear',isCrescent=G.board.id==='crescent';
+  const isOrbit=G.board.id==='orbit',isIsl=G.board.id==='islands',isInf=G.board.id==='infinity',isKey=G.board.id==='key',isHg=G.board.id==='hourglass',isFan=G.board.id==='fan',isMill=G.board.id==='windmill',isSun=G.board.id==='sun',isIce=G.board.id==='ice',isGear=G.board.id==='gear',isCrescent=G.board.id==='crescent';
   let cx=(isOrbit||isIsl)?.5:G.coords.reduce((s,c)=>s+c.x,0)/G.coords.length,cy=(isOrbit||isIsl)?.5:G.coords.reduce((s,c)=>s+c.y,0)/G.coords.length;
   if(isInf){const L=G.coords.filter(c=>c.x<.5);cx=L.reduce((s,c)=>s+c.x,0)/L.length;cy=.5}
   if(G.cc){cx=G.cc.x;cy=G.cc.y}
@@ -1441,11 +1440,6 @@ function buildBoardDOM(){
       <polygon points="${pts}" fill="#0d9488" fill-opacity=".42" stroke="#5eead4" stroke-opacity=".55" stroke-width="${G.tsize*100}" stroke-linejoin="round"/>
       <path d="M 20 30 L 50 78 L 80 30 M 20 30 L 50 20 L 80 30 M 50 20 L 50 78" fill="none" stroke="#99f6e4" stroke-opacity=".28" stroke-width=".45"/>
     </svg>`;
-  }else if(isBlos){
-    const pollen=[[14,16,.55],[86,15,.45],[91,78,.5],[10,80,.48],[22,8,.38],[78,90,.42],[8,30,.35],[92,32,.38]].map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#fef08a" fill-opacity=".45"/>`).join('');
-    svg=`<svg viewBox="0 0 100 100" class="absolute inset-0 w-full h-full rounded-2xl" style="background:radial-gradient(circle at ${cx*100}% ${cy*100}%,#3b0764 0%,#1f0826 52%,#090d16 100%)">
-     ${pollen}${blossomSVG(cx,cy,pts,G.tsize,false)}
-    </svg>`;
   }else{
     svg=`<svg viewBox="0 0 100 100" class="absolute inset-0 w-full h-full">
      <defs><radialGradient id="bgG"><stop offset="0" stop-color="${G.board.bg}" stop-opacity=".9"/><stop offset="1" stop-color="${G.board.bg}" stop-opacity=".45"/></radialGradient></defs>
@@ -1454,7 +1448,7 @@ function buildBoardDOM(){
   }
   bd.innerHTML=`${svg}
    <div id="tiles"></div>
-   <div id="center" class="absolute text-center pointer-events-none" style="left:${cx*100}%;top:${cy*100}%;transform:translate(-50%,-50%);font-size:${isOrbit||isIsl||isBlos||isInf||isKey||isHg||isFan||isMill||isSun||isIce||isGear||isCrescent?1.9:2.2}cqw;width:${isCrescent?18:isOrbit||isIsl||isBlos||isInf||isKey||isHg||isFan||isMill||isSun||isIce||isGear?28:34}%">
+   <div id="center" class="absolute text-center pointer-events-none" style="left:${cx*100}%;top:${cy*100}%;transform:translate(-50%,-50%);font-size:${isOrbit||isIsl||isInf||isKey||isHg||isFan||isMill||isSun||isIce||isGear||isCrescent?1.9:2.2}cqw;width:${isCrescent?18:isOrbit||isIsl||isInf||isKey||isHg||isFan||isMill||isSun||isIce||isGear?28:34}%">
      <div class="font-black opacity-80" style="font-size:1.25em">${G.board.name}</div>
      <div id="cTurn" class="mt-1"></div>
      <div id="diceBox" class="flex gap-2 justify-center mt-2" style="font-size:1.4em"></div>
@@ -1470,7 +1464,7 @@ function tileHTML(t,i){
   const own=t.owner!=null?G.players[t.owner]:null;
   if(t.type==='prop'){
     const hs=t.houses===5?'🏨':t.houses>0?'🏠'.repeat(t.houses):'';
-    inner=`<div class="bar" style="background:${t.color}"></div><div class="nm" style="margin-top:18%;font-size:${t.name.length>9?.85:1}em">${t.name}</div><div class="pr">${hs?`<span style="font-size:.8em;letter-spacing:-2px">${hs}</span>`:'$'+t.price}</div>`;
+    inner=`<div class="bar" style="background:${t.color}"></div><div class="nm" style="margin-top:18%;font-size:${t.name.length>9?.85:1}em">${t.name}</div><div class="pr">${hs?`<span style="font-size:.8em;letter-spacing:-2px">${hs}</span>`:(G.quickBuild&&(t.landLevel||0)>0?`🪴L${t.landLevel||0}`:'$'+t.price)}</div>`;
   }else inner=`<div class="ic">${icon}</div><div class="nm" style="font-size:.8em">${t.name}</div>${t.price?`<div class="pr">$${t.price}</div>`:''}${t.type==='parking'?`<div class="pr" style="font-weight:800;color:${(G.pot||0)>0?'#16a34a':'#64748b'}">$${G.pot||0}</div>`:''}`;
   let cls='tile';
   if(G.sel){cls+=G.sel.valid.has(i)?' selectable':' dim'}
@@ -1635,9 +1629,9 @@ const EFF={
  jailTarget:{run:async(p,c,ok)=>{const o=await chooseOpp(p,'Penjarakan siapa?',o=>!o.inJail);if(!o)return;ok();sendJail(o);if(c.ri===3)pay(o,150,null)}},
  jailFree:{run:async(p,c,ok)=>{ok();if(p.inJail){p.inJail=false;p.jailTurns=0;if(G.phase==='jail')G.phase='pre';log(`🗝️ ${p.name} bebas dari penjara!`)}else{p.st.jailImmune+=c.val;log(`🗝️ ${p.name} kebal penjara ${c.val}x`)}}},
  energy:{need:p=>p.energy>=p.maxE?'Energi sudah penuh':null,run:async(p,c,ok)=>{ok();p.energy=Math.min(p.maxE,p.energy+c.val);log(`⚡ ${p.name} memulihkan energi`)}},
- upgradeFree:{need:p=>p.st.noBuild>0?'Pembangunanmu sedang disegel':null,run:async(p,c,ok)=>{
-   const i=await chooseTile(p,t=>t.type==='prop'&&t.owner===p.id&&t.houses<5&&!t.mort,'Klik propertimu untuk dibangun',v=>v.sort((a,b)=>G.tiles[b].price-G.tiles[a].price)[0]);
-   if(i==null)return;ok();const t=G.tiles[i];t.houses=Math.min(5,t.houses+c.val);log(`🏗️ ${p.name} membangun di ${t.name} (level ${t.houses})`)}},
+ upgradeFree:{need:p=>p.st.noBuild>0?'Pembangunanmu sedang disegel':(G.quickBuild&&quickBuildCount(p)>=3?'Batas 3 aksi pembangunan per giliran sudah tercapai':null),run:async(p,c,ok)=>{
+   const i=await chooseTile(p,t=>t.type==='prop'&&t.owner===p.id&&t.houses<5&&!t.mort&&(!G.quickBuild||(t.landLevel||0)>=2&&quickBuildOpen(p)),'Klik propertimu untuk dibangun',v=>v.sort((a,b)=>G.tiles[b].price-G.tiles[a].price)[0]);
+   if(i==null)return;ok();const t=G.tiles[i],old=t.houses,add=G.quickBuild?Math.min(c.val,3-quickBuildCount(p),5-old):c.val;t.houses=Math.min(5,t.houses+add);if(G.quickBuild)p.buildActions=(p.buildActions||0)+Math.max(0,t.houses-old);log(`🏗️ ${p.name} membangun di ${t.name} (level ${t.houses})`)}},
  downgrade:{run:async(p,c,ok)=>{
    const i=await chooseTile(p,t=>atkOk(p,t)&&t.houses>0,'Klik properti lawan yang ingin dihancurkan',v=>v.sort((a,b)=>G.tiles[b].houses*G.tiles[b].price-G.tiles[a].houses*G.tiles[a].price)[0]);
    if(i==null)return;ok();const t=G.tiles[i];t.houses=Math.max(0,t.houses-c.val);log(`💥 Bangunan di ${t.name} hancur! (level ${t.houses})`)}},
@@ -1771,13 +1765,13 @@ const EFF={
    if(p.isBot)k=src.slice().sort((a,b)=>a.ri-b.ri)[0];
    else k=await ask(p,{title:'🏷️ Pilih kartu yang dijual',html:'Kartu akan dibuang dan kamu menerima uang dari bank:',buttons:[...src.map(x=>({label:`${x.icon} ${x.name}<br><span class="text-xs font-normal">${RAR[x.rarity].name} • +${fmt(V[x.ri])}</span>`,value:x,cls:'bg-indigo-700 hover:bg-indigo-500 text-left'})),{label:'Batal',value:null,cls:'bg-slate-600'}]});
    if(!k)return;ok();const i=p.hand.findIndex(x=>x.uid===k.uid);if(i>=0)p.hand.splice(i,1);p.money+=V[k.ri];log(`🏷️ ${p.name} menjual kartu ${k.name} seharga ${fmt(V[k.ri])}`)}},
- buildAll:{need:p=>p.st.noBuild>0?'Pembangunanmu sedang disegel':owned(p).some(t=>t.type==='prop'&&t.houses<5&&!t.mort)?null:'Tidak ada properti yang bisa dibangun',run:async(p,c,ok)=>{ok();let n=0;owned(p).forEach(t=>{if(t.type==='prop'&&t.houses<5&&!t.mort){t.houses++;n++}});log(`🏙️ ${p.name} membangun ${n} rumah gratis sekaligus!`)}},
+ buildAll:{need:p=>p.st.noBuild>0?'Pembangunanmu sedang disegel':owned(p).some(t=>t.type==='prop'&&t.houses<5&&!t.mort&&(!G.quickBuild||(t.landLevel||0)>=2))?null:'Tidak ada properti yang bisa dibangun',run:async(p,c,ok)=>{ok();let n=0;owned(p).forEach(t=>{if(t.type==='prop'&&t.houses<5&&!t.mort&&(!G.quickBuild||(t.landLevel||0)>=2)&&( !G.quickBuild||quickBuildCount(p)<3)){t.houses++;n++;if(G.quickBuild)p.buildActions=(p.buildActions||0)+1}});log(`🏙️ ${p.name} membangun ${n} rumah gratis sekaligus!`)}},
 };
 
 /* ================= CORE MECHANICS ================= */
 function calcRent(t,forValuation=false){
   const o=G.players[t.owner];if(o.inJail&&!forValuation)return 0;let r=0;
-  if(t.type==='prop'){r=t.rent*RENT_MULT[t.houses];if(t.houses===0&&ownsGroup(o.id,t.group))r*=2}
+  if(t.type==='prop'){r=t.rent*RENT_MULT[t.houses];if(G.quickBuild){if((t.landLevel||0)>0)r*=1+0.25*(t.landLevel||0)}else if(t.houses===0&&ownsGroup(o.id,t.group))r*=2}
   else if(t.type==='station'){const c=G.tiles.filter(x=>x.type==='station'&&x.owner===o.id).length;r=25*2**(c-1)}
   else if(t.type==='util'){const c=G.tiles.filter(x=>x.type==='util'&&x.owner===o.id).length;r=(G.lastRoll==null?7:G.lastRoll)*(c>=2?10:4)}
   r*=G.mod.rent;if(o.st.boostTurns>0)r*=o.st.boost;if(t.trap)r*=1.5;if(t.disc>0)r*=.5;if(t.mort)r=0;return Math.round(r);
@@ -2050,7 +2044,7 @@ function tileInfo(t){
   let h=`<div class="rounded-lg p-3 bg-slate-800">`;
   if(t.type==='prop'){h+=`<div class="h-3 rounded mb-2" style="background:${t.color}"></div><div class="grid grid-cols-2 gap-1 text-xs">
     <span>Harga</span><b>${fmt(t.price)}</b><span>Sewa dasar</span><b>${fmt(t.rent*G.mod.rent)} (×2 jika 1 set)</b>
-    ${[1,2,3,4].map(k=>`<span>${k} 🏠</span><b>${fmt(t.rent*RENT_MULT[k]*G.mod.rent)}</b>`).join('')}<span>🏨 Hotel</span><b>${fmt(t.rent*RENT_MULT[5]*G.mod.rent)}</b><span>Biaya rumah</span><b>${fmt(t.hc)}</b></div>`}
+    ${[1,2,3,4].map(k=>`<span>${k} 🏠</span><b>${fmt(t.rent*RENT_MULT[k]*G.mod.rent)}</b>`).join('')}<span>🏨 Hotel</span><b>${fmt(t.rent*RENT_MULT[5]*G.mod.rent)}</b><span>Biaya rumah</span><b>${fmt(t.hc)}</b>${G.quickBuild?`<span>Level tanah</span><b>${t.landLevel||0}/3 · +${Math.round((t.landLevel||0)*25)}% sewa · upgrade ${fmt(t.hc)}</b>`:''}</div>`}
   else if(t.type==='station')h+=`Stasiun — Sewa: $25 / $50 / $100 / $200 tergantung jumlah stasiun yang dimiliki.`;
   else if(t.type==='util')h+=`Utilitas — Sewa: dadu ×4 (1 dimiliki) atau ×10 (2 dimiliki).`;
   else h+={start:`Lewati START untuk mendapat ${fmt(G.mod.start)}.`,jail:'Pemain yang dipenjara tidak menerima sewa hingga bebas. Sekadar berkunjung tidak memengaruhi sewa.',parking:`Rest Area: +$50, +2 energi, dan semua uang pajak yang terkumpul (sekarang ${fmt(G.pot||0)}).`,gotojail:'Langsung masuk penjara!',chance:'Ambil kejadian acak.',card:`Dapat ${G.mod.cardTile} kartu strategi.`,energy:`Pulihkan ${G.mod.energyTile} energi.`,tax:`Bayar pajak ${fmt(t.amt*G.mod.tax)}.`}[t.type];
@@ -2062,12 +2056,18 @@ function tileInfo(t){
     if(t.mort)h+=`<p class="text-xs text-rose-300">🔒 Digadai — tidak menghasilkan sewa. Tebus: ${fmt(redeemCost(t))} • Harga sita lawan: ${fmt(seizeCost(t))}</p>`}
   return h+'</div>';
 }
+function quickBuildCount(p){return Math.max(0,p.buildActions||0)}
+function quickBuildOpen(p){return !!(G?.quickBuild&&p&&quickBuildCount(p)<3&&!(p.st.noBuild>0))}
+function canUpgradeLand(p,t){return !!(G?.quickBuild&&t?.type==='prop'&&t.owner===p.id&&(t.landLevel||0)<3&&!t.houses&&!t.mort&&p.money>=t.hc&&!(p.st.noBuild>0))}
+function canBuildHouse(p,t){if(!t||t.type!=='prop'||t.owner!==p.id||t.houses>=5||t.mort||p.money<t.hc||p.st.noBuild>0)return false;if(G?.quickBuild)return (t.landLevel||0)>=2&&quickBuildOpen(p);return ownsGroup(p.id,t.group)}
 function applyTileOp(p,t,r){
-  const canBuild=t.type==='prop'&&t.owner===p.id&&ownsGroup(p.id,t.group)&&t.houses<5&&p.money>=t.hc&&!t.mort&&!(p.st.noBuild>0);
-  if(r==='build'&&canBuild){p.money-=t.hc;t.houses++;log(`🏗️ ${p.name} membangun di ${t.name} (level ${t.houses})`)}
+  const canBuild=canBuildHouse(p,t);
+  if(r==='upgrade'&&canUpgradeLand(p,t)){p.money-=t.hc;t.landLevel=(t.landLevel||0)+1;log(`🪴 ${p.name} meningkatkan tanah ${t.name} ke level ${t.landLevel} (-${fmt(t.hc)}). Upgrade tidak memakai batas pembangunan rumah.`)}
+  if(r==='build'&&canBuild){p.money-=t.hc;t.houses++;if(G.quickBuild)p.buildActions=(p.buildActions||0)+1;log(`🏗️ ${p.name} membangun di ${t.name} (level ${t.houses})${G.quickBuild?` · sisa aksi pembangunan ${3-p.buildActions}/3`:''}`)}
+  if(r==='downgradeLand'&&G.quickBuild&&t.owner===p.id&&(t.landLevel||0)>0&&!t.houses){t.landLevel--;p.money+=Math.floor(t.hc/2);log(`↘️ ${p.name} menurunkan ${t.name} ke tanah level ${t.landLevel} dan menerima ${fmt(Math.floor(t.hc/2))}`)}
   if(r==='redeem'&&t.owner===p.id&&t.mort&&t.lockR>G.round){toast(`🔐 Gadai ${t.name} dikunci sampai putaran ${t.lockR}`,'#ef4444');return}
   if(r==='redeem'&&t.owner===p.id&&t.mort&&p.money>=redeemCost(t)){p.money-=redeemCost(t);t.mort=false;log(`🔓 ${p.name} menebus ${t.name} seharga ${fmt(redeemCost(t))}`)}
-  if(r==='mortgage'&&t.owner===p.id&&buyable(t)&&!t.houses&&!t.mort){t.mort=true;wipeFx(t);p.money+=mortVal(t);log(`🏚️ ${p.name} menggadaikan ${t.name} dan menerima ${fmt(mortVal(t))}`)}
+  if(r==='mortgage'&&t.owner===p.id&&buyable(t)&&!t.houses&&!(G.quickBuild&&(t.landLevel||0)>0)&&!t.mort){t.mort=true;wipeFx(t);p.money+=mortVal(t);log(`🏚️ ${p.name} menggadaikan ${t.name} dan menerima ${fmt(mortVal(t))}`)}
   if(r==='sell'&&t.owner===p.id&&t.houses>0){t.houses--;p.money+=t.hc/2;log(`🔨 ${p.name} menjual rumah di ${t.name}`)}
 }
 // Open the same management actions as a board tile; no second set of transaction rules.
@@ -2079,7 +2079,7 @@ function missingGroupLand(g){if(!g.missing.length)return '';return `<div class="
 function drawProperties(){const dlg=$('#propertyDialog'),p=cp();if(p.id!==propertiesPid||!propertyAccess(p)){dlg.close();return}const mineTiles=owned(p).filter(buyable),groups=new Map();
 for(const t of G.tiles){if(!buyable(t))continue;const land=t.type==='prop',key=land?t.group:t.type;if(!groups.has(key))groups.set(key,{order:land?t.group:(key==='station'?1000:1001),name:land?`${propertyColors[t.group%GCOL.length]} · Grup ${t.group+1}`:(key==='station'?'🚄 Stasiun':'💡 Utilitas'),color:land?t.color:'#94a3b8',land,total:0,list:[],missing:[]});const g=groups.get(key);g.total++;if(t.owner===p.id)g.list.push(t);else if(land)g.missing.push(t)}
 $('#propSummary').textContent=`${p.name} · ${mineTiles.length} aset · Saldo ${fmt(p.money)}`;
-$('#propGroups').innerHTML=[...groups.values()].filter(g=>g.list.length).sort((a,b)=>a.order-b.order).map(g=>`<section style="--group:${g.color}"><h3>${g.name}<span>${g.list.length}/${g.total}${g.land&&g.list.length===g.total?' · Set lengkap':''}</span></h3>${g.list.map(t=>`<div class="propLine"><div><b>${t.name}</b><small>${t.mort?'Digadaikan':(t.type==='prop'?(t.houses===5?'Hotel':t.houses?t.houses+' rumah':'Tanpa bangunan'):'Aktif')} · Sewa ${fmt(G.holiday?0:calcRent(t))}</small></div><button type="button" aria-label="Kelola ${t.name}" onclick="manageProperty(${G.tiles.indexOf(t)})">Kelola</button></div>`).join('')}${missingGroupLand(g)}</section>`).join('')||'<p class="empty">Belum ada properti. Tanah, stasiun, dan utilitas yang kamu peroleh akan muncul di sini.</p>'}
+$('#propGroups').innerHTML=[...groups.values()].filter(g=>g.list.length).sort((a,b)=>a.order-b.order).map(g=>`<section style="--group:${g.color}"><h3>${g.name}<span>${g.list.length}/${g.total}${g.land&&g.list.length===g.total?' · Set lengkap':''}</span></h3>${g.list.map(t=>`<div class="propLine"><div><b>${t.name}</b><small>${t.mort?'Digadaikan':(t.type==='prop'?(t.houses===5?'Hotel':t.houses?t.houses+' rumah':(G.quickBuild?`Tanah level ${t.landLevel||0}`:'Tanpa bangunan')):'Aktif')} · Sewa ${fmt(G.holiday?0:calcRent(t))}</small></div><button type="button" aria-label="Kelola ${t.name}" onclick="manageProperty(${G.tiles.indexOf(t)})">Kelola</button></div>`).join('')}${missingGroupLand(g)}</section>`).join('')||'<p class="empty">Belum ada properti. Tanah, stasiun, dan utilitas yang kamu peroleh akan muncul di sini.</p>'}
 async function manageProperty(i){const p=cp();if(p.id!==propertiesPid||!propertyAccess(p)||G.tiles[i]?.owner!==p.id)return;$('#propertyDialog').close();await tileClick(i);if(cp()===p&&propertyAccess(p))openProperties()}
 async function tileClick(i){
   if(!G)return;
@@ -2088,14 +2088,18 @@ async function tileClick(i){
   if(G.busy&&!inAuc)return;
   const t=G.tiles[i],p=aucBidder()||cp();
   const myTurn=mine(p)&&t.owner===p.id&&t.type==='prop'&&!G.over;
-  const canBuild=myTurn&&ownsGroup(p.id,t.group)&&t.houses<5&&p.money>=t.hc&&!t.mort&&!(p.st.noBuild>0);
+  const canBuild=myTurn&&canBuildHouse(p,t),canUpgrade=myTurn&&canUpgradeLand(p,t);
+  const buildStatus=G.quickBuild?`<p class="text-xs text-emerald-300 mt-2">🏗️ Bangun Cepat · Tanah level ${t.landLevel||0}/3 · +${Math.round((t.landLevel||0)*25)}% sewa · Rumah giliran ini: ${quickBuildCount(p)}/3.</p>${(t.landLevel||0)<2?`<p class="text-xs text-amber-300">Tanah mulai di level 0. Upgrade ke level ${(t.landLevel||0)+1} (biaya ${fmt(t.hc)}; tidak dihitung dalam batas rumah). Level 2 membuka pembangunan rumah.</p>`:''}`:'';
   const btns=[{label:'Tutup',value:null,cls:'bg-slate-600'}];
   const mineB=mine(p)&&t.owner===p.id&&buyable(t)&&!G.over;
   if(mineB&&t.mort&&!inAuc)btns.push({label:`🔓 Tebus ${fmt(redeemCost(t))}`,value:'redeem',cls:'bg-sky-600',disabled:p.money<redeemCost(t)});
-  if(mineB&&!t.mort)btns.push({label:t.houses>0?'🏚️ Gadai (jual bangunan dulu)':`🏚️ Gadai +${fmt(mortVal(t))}`,value:'mortgage',cls:'bg-rose-700',disabled:t.houses>0});
+  if(mineB&&!t.mort)btns.push({label:t.houses>0||G.quickBuild&&(t.landLevel||0)>0?'🏚️ Gadai (jual bangunan/upgrade dulu)':`🏚️ Gadai +${fmt(mortVal(t))}`,value:'mortgage',cls:'bg-rose-700',disabled:t.houses>0||G.quickBuild&&(t.landLevel||0)>0});
   if(myTurn&&t.houses>0)btns.push({label:`Jual 🏠 +${fmt(t.hc/2)}`,value:'sell',cls:'bg-amber-700'});
+  if(myTurn&&!inAuc&&G.quickBuild&&(t.landLevel||0)<3&&!t.houses)btns.push({label:`🪴 Upgrade tanah ke level ${(t.landLevel||0)+1} · ${fmt(t.hc)}`,value:'upgrade',cls:'bg-teal-700',disabled:!canUpgrade});
+  if(myTurn&&!inAuc&&G.quickBuild&&(t.landLevel||0)>0&&!t.houses)btns.push({label:`↘️ Turunkan tanah · +${fmt(Math.floor(t.hc/2))}`,value:'downgradeLand',cls:'bg-slate-700'});
   if(myTurn&&!inAuc)btns.push({label:`Bangun ${t.houses===4?'🏨':'🏠'} ${fmt(t.hc)}`,value:'build',cls:'bg-emerald-600',disabled:!canBuild});
-  const r=await modal({title:t.name,html:tileInfo(t)+(myTurn&&!inAuc&&!ownsGroup(p.id,t.group)?'<p class="text-xs text-amber-300 mt-2">Kuasai 1 set warna untuk membangun.</p>':''),buttons:btns});
+  const setHelp=myTurn&&!inAuc&&!G.quickBuild&&!ownsGroup(p.id,t.group)?'<p class="text-xs text-amber-300 mt-2">Kuasai 1 set warna untuk membangun.</p>':'';
+  const r=await modal({title:t.name,html:tileInfo(t)+buildStatus+setHelp,buttons:btns});
   if(r){if(ONL.on&&!ONL.host)olNet({t:'tile',i,op:r});else applyTileOp(p,t,r)}
   render();if(window._aCtx)drawBid(window._aCtx.A,window._aCtx.q);
 }
@@ -2104,7 +2108,7 @@ async function tileClick(i){
 function startTurn(){
   if(G.over)return;const p=cp();
   if(p.bankrupt){G.phase='post';return endTurn()}
-  G.phase='pre';G.doubles=0;p.turns++;fxTick();p.st.train=false;
+  G.phase='pre';G.doubles=0;p.turns++;p.buildActions=0;fxTick();
   if(p.st.boostTurns>0)p.st.boostTurns--;
   owned(p).forEach(t=>{if(t.fort>0){t.fort--;if(!t.fort)log(`🏰 Benteng di ${t.name} runtuh`)}});
   log(`<span style="color:${p.color}" class="font-bold">— Giliran ${p.name} (ke-${p.turns}) —</span>`);
@@ -2250,7 +2254,7 @@ async function doRoll(){await settleDebts();
 const TRAIN_FEE=50;
 const trainDests=p=>G.tiles.map((t,i)=>i).filter(i=>{const t=G.tiles[i];return t.type==='station'&&t.owner===p.id&&!t.mort&&i!==p.pos});
 function trainOk(p){
-  if(!p||G.over||p.bankrupt||p.inJail||p.st.train||!['pre','post'].includes(G.phase))return false;
+  if(!p||G.over||p.bankrupt||p.inJail||!['pre','post'].includes(G.phase))return false;
   const t=G.tiles[p.pos];
   return t.type==='station'&&t.owner===p.id&&!t.mort&&p.money>=TRAIN_FEE&&trainDests(p).length>0;
 }
@@ -2262,7 +2266,7 @@ async function rideTrain(p){
     const i=await chooseTile(p,(t,k)=>ds.includes(k),`🚄 Klik stasiun tujuan (biaya ${fmt(TRAIN_FEE)})`,v=>v.sort((a,b)=>trainScore(p,b)-trainScore(p,a))[0]);
     if(i==null)return;
     pay(p,TRAIN_FEE,null);if(p.bankrupt)return;
-    p.st.train=true;p.pos=i;renderTokens();
+    p.pos=i;renderTokens();
     log(`🚄 ${p.name} naik kereta ke ${G.tiles[i].name} (-${fmt(TRAIN_FEE)})`);
     await sleep(300);await landOn(p);
   }finally{G.busy=false;render()}
@@ -2375,8 +2379,8 @@ function tradeError(a,b,offer,req){
   if(!offer.money&&!offer.props.length&&!offer.cards.length&&!req.money&&!req.props.length)return 'Pilih sesuatu untuk ditukar';
   if(a.money<offer.money)return `Uangmu tidak cukup`;
   if(b.money<req.money)return `${b.name} tidak punya cukup uang`;
-  for(const i of offer.props){const t=G.tiles[i];if(t.owner!==a.id||t.houses>0)return `${t.name} tidak bisa diperdagangkan`}
-  for(const i of req.props){const t=G.tiles[i];if(t.owner!==b.id||t.houses>0)return `${t.name} tidak bisa diperdagangkan`}
+  for(const i of offer.props){const t=G.tiles[i];if(t.owner!==a.id||t.houses>0||G.quickBuild&&(t.landLevel||0)>0)return `${t.name} tidak bisa diperdagangkan`}
+  for(const i of req.props){const t=G.tiles[i];if(t.owner!==b.id||t.houses>0||G.quickBuild&&(t.landLevel||0)>0)return `${t.name} tidak bisa diperdagangkan`}
   if(b.hand.length+offer.cards.length>HAND_MAX)return `Tangan ${b.name} tidak muat menerima ${offer.cards.length} kartu`;
   return null;
 }
@@ -2528,7 +2532,8 @@ function botBuild(p){
   owned(p).filter(t=>t.mort&&!(t.lockR>G.round)).forEach(t=>{const rc=redeemCost(t);if(p.money-rc>250){p.money-=rc;t.mort=false;log(`🔓 ${p.name} menebus ${t.name} seharga ${fmt(rc)}`)}});
   if(p.money<100){let g=0;for(const t of owned(p).filter(t=>!t.mort&&!t.houses).sort((a,b)=>calcRent(a)-calcRent(b))){if(g>=2||p.money>=150)break;applyTileOp(p,t,'mortgage');g++}}
   for(const t of owned(p).filter(t=>t.type==='prop').sort((a,b)=>b.price-a.price)){
-    while(n<3&&!(p.st.noBuild>0)&&ownsGroup(p.id,t.group)&&t.houses<5&&!t.mort&&p.money-t.hc>250){p.money-=t.hc;t.houses++;n++;log(`🏗️ ${p.name} membangun di ${t.name} (level ${t.houses})`)}
+    while(G.quickBuild&&(t.landLevel||0)<3&&!t.houses&&!(p.st.noBuild>0)&&!t.mort&&p.money-t.hc>250){p.money-=t.hc;t.landLevel=(t.landLevel||0)+1;log(`🪴 ${p.name} meningkatkan tanah ${t.name} ke level ${t.landLevel} (upgrade tidak memakai batas rumah)`)}
+    while(n<3&&!(p.st.noBuild>0)&&canBuildHouse(p,t)&&p.money-t.hc>250){p.money-=t.hc;t.houses++;n++;if(G.quickBuild)p.buildActions=(p.buildActions||0)+1;log(`🏗️ ${p.name} membangun di ${t.name} (level ${t.houses})`)}
   }
   render();
 }
@@ -2579,15 +2584,27 @@ let fxTab='s',fxSelected=0,fxViewerId=0;
 const fxDialog=()=>document.getElementById('fxDialog');
 function fxOpen(){if(!G?.market)return;fxViewerId=ONL.on?ONL.me:cp().id;fxTab='s';fxSelected=0;fxDialog().showModal();fxDraw()}
 function fxNav(tab,i=0){fxTab=tab;fxSelected=i;fxDraw()}
+function fxUpdateTotals(){
+ const out=document.getElementById('fxTotals');if(!out)return;
+ const raw=Number(document.getElementById('fxQty')?.value),n=Number.isSafeInteger(raw)&&raw>0?raw:0;
+ let buy=0,sell=0,label='';
+ if(fxTab==='s'){
+   const q=G.market.quotes[fxSelected];if(!q)return;buy=q.px*n;sell=q.px*n;label=`${n.toLocaleString('id-ID')} lembar × ${fmt(q.px)}. Transaksi saham tidak dikenai biaya tambahan.`;
+ }else if(fxTab==='b'){
+   buy=fxAsk(fxSelected)*n;sell=fxBid(fxSelected)*n;label=`${n.toLocaleString('id-ID')} unit × harga beli ${fmt(fxAsk(fxSelected))} / harga jual ${fmt(fxBid(fxSelected))} per unit. Penjualan memakai harga jual saat ini; pilih lot dengan jumlah unit yang cukup.`;
+ }else return;
+ const money=v=>n?fmt(Math.round(v)):'—';
+ out.innerHTML=`<div><small>Total biaya beli</small><strong>${money(buy)}</strong></div><div class="sell"><small>Perkiraan hasil jual</small><strong>${money(sell)}</strong></div><div class="hint">${n?label:'Masukkan jumlah unit bulat di atas untuk menghitung total beli dan jual.'}</div>`;
+}
 function fxSend(op,i,id){const p=G.players[fxViewerId],n=Number(document.getElementById('fxQty').value);if(!mine(p)||!fxAllowed(p)||!Number.isSafeInteger(n)||n<1){toastL('Masukkan jumlah unit bulat positif pada giliranmu.');return}const m={t:'invest',op,i,n,id,turn:G.market.turn};if(ONL.on&&!ONL.host)olNet(m);else fxOrder(p,m)}
 const fxSigned=n=>(n<0?'−':'+')+fmt(Math.abs(n));
 function fxChart(q){const h=q.hist,lo=Math.min(...h),hi=Math.max(...h),y=v=>hi===lo?50:84-(v-lo)/(hi-lo)*68,pts=h.map((v,i)=>`${8+i*384/Math.max(1,h.length-1)},${y(v)}`).join(' ');return `<div class="fxChart"><div>Riwayat harga <b>${fmt(lo)} – ${fmt(hi)}</b></div><svg viewBox="0 0 400 100" role="img" aria-label="Grafik harga: ${h.join(', ')}"><path d="M8 16H392 M8 50H392 M8 84H392" stroke="#273c49" fill="none"/><polyline points="${pts}" fill="none" stroke="#58dbc2" stroke-width="3"/><circle cx="${h.length>1?392:8}" cy="${y(h.at(-1))}" r="4" fill="#8ef4dd"/></svg><div>${h.length===1?'Harga pembukaan · menunggu event pertama':`${h.length} harga terakhir · satu titik per penetapan harga`}</div></div>`}
-function fxDraw(){const dlg=fxDialog();if(!dlg.open)return;const p=G.players[fxViewerId],m=G.market;if(!p||!m||G.over||(!ONL.on&&cp()!==p)){dlg.close();return}const old=document.getElementById('fxQty')?.value||'1',a=p.inv,i=fxSelected,disabled=mine(p)&&fxAllowed(p)?'':'disabled',nav=(t,label)=>`<button class="${t===fxTab?'active':''}" onclick="fxNav('${t}')">${label}</button>`,qty=`<label>Jumlah unit <input id="fxQty" type="number" value="1" min="1" step="1"></label>`,act=(op,i,label,id=0)=>`<button class="fxAct" ${disabled} onclick="fxSend('${op}',${i},${id})">${label}</button>`,stats=items=>`<div class="fxStats">${items.map(([k,v])=>`<div><small>${k}</small><strong>${v}</strong></div>`).join('')}</div>`,row=(k,v)=>`<div class="fxRow"><span>${k}</span><b>${v}</b></div>`;let body='';
+function fxDraw(){const dlg=fxDialog();if(!dlg.open)return;const p=G.players[fxViewerId],m=G.market;if(!p||!m||G.over||(!ONL.on&&cp()!==p)){dlg.close();return}const old=document.getElementById('fxQty')?.value||'1',a=p.inv,i=fxSelected,disabled=mine(p)&&fxAllowed(p)?'':'disabled',nav=(t,label)=>`<button class="${t===fxTab?'active':''}" onclick="fxNav('${t}')">${label}</button>`,qty=`<label>Jumlah unit <input id="fxQty" type="number" value="1" min="1" step="1" oninput="fxUpdateTotals()"></label><div class="fxTotals" id="fxTotals"></div>`,act=(op,i,label,id=0)=>`<button class="fxAct" ${disabled} onclick="fxSend('${op}',${i},${id})">${label}</button>`,stats=items=>`<div class="fxStats">${items.map(([k,v])=>`<div><small>${k}</small><strong>${v}</strong></div>`).join('')}</div>`,row=(k,v)=>`<div class="fxRow"><span>${k}</span><b>${v}</b></div>`;let body='';
 if(fxTab==='s'){const s=FXstocks[i],q=m.quotes[i],diff=q.px-q.prev,h=a.shares[i];body=`<div class="fxGrid"><aside>${FXstocks.map((x,j)=>`<button class="${j===i?'active':''}" onclick="fxNav('s',${j})"><span>${x[3]} ${x[0]}</span><b>${fmt(m.quotes[j].px)}</b></button>`).join('')}</aside><article><small>${s[2]} · ${s[0]}</small><h2>${s[3]} ${s[1]}</h2><div class="fxPrice">${fmt(q.px)} <em style="color:${diff<0?'#ffa6a6':'#8ce8cd'}">${fxSigned(diff)} (${diff>0?'+':''}${(diff*100/q.prev).toFixed(2)}%)</em></div>${fxChart(q)}${stats([['Volume kumulatif',q.vol+' lembar'],['Saham beredar',s[5]],['Tersedia',fxFree(i)],['Dividen / lembar',s[6]?fmt(s[6])+' tiap G8*':'Tidak ada']])}<div class="fxOrder">${qty}${act('sb',i,'Beli saham')}${act('ss',i,'Jual saham')}</div><small>Dimiliki: ${h.n} lembar. *Dividen dibayar pada kelipatan 8 giliran global.</small></article></div>`}
 if(fxTab==='b'){const b=FXbonds[i],lots=a.lots.filter(l=>l.i===i),c=Math.round(b[2]*b[3]/100);body=`<div class="fxGrid"><aside>${FXbonds.map((x,j)=>`<button class="${i===j?'active':''}" onclick="fxNav('b',${j})">${x[0]}</button>`).join('')}</aside><article><small>PENDAPATAN TETAP · SERI 0${i+1}</small><h2>${b[0]}</h2><p>Beli unit untuk menerima ${fmt(c)} per unit setiap ${b[4]} giliran. Pada akhir tenor, kupon terakhir dan nilai nominal dibayar otomatis.</p><p>Jika langsung dijual kembali, selisih harga beli dan jual adalah <b>${fmt(fxAsk(i)-fxBid(i))} per unit</b>.</p>${stats([['Harga beli kini',fmt(fxAsk(i))],['Nilai nominal',fmt(b[2])],['Harga jual kini',fmt(fxBid(i))],['Risiko harga jual',['','Rendah','Sedang','Tinggi'][b[6]]],['Kupon per periode',b[3]+'% dari nominal'],['Tenor',b[5]+' giliran'],['Kupon jika beli kini','G'+(m.turn+b[4])],['Jatuh tempo jika beli kini','G'+(m.turn+b[5])]])}<div class="fxOrder">${qty}${act('bb',i,'Beli obligasi')}</div><h3>Kepemilikan aktif</h3>${lots.map(l=>row(`#${l.id} · ${l.n} unit<br><small>Kupon G${l.next} · jatuh tempo G${l.end}</small>`,act('bs',i,'Jual unit',l.id))).join('')||'<p>Belum memiliki seri ini.</p>'}<small>Jumlah unit di atas juga berlaku untuk penjualan. Unit yang dijual tidak menerima pembayaran berikutnya.</small></article></div>`}
 if(fxTab==='p'){body=`<h2>Portofolio investasi</h2>${stats([['Nilai pasar investasi',fmt(fxValue(p))],['Laba/rugi saham terbuka',fxSigned(a.shares.reduce((v,h,j)=>v+h.n*m.quotes[j].px-h.cost,0))]])}<h3>Saham</h3>${a.shares.map((h,j)=>{if(!h.n&&!h.gain&&!h.div)return '';return row(`${FXstocks[j][0]} · ${h.n} lembar<br><small>Modal tersisa ${fmt(h.cost)} · nilai ${fmt(h.n*m.quotes[j].px)}</small>`,`P/L terbuka ${fxSigned(h.n*m.quotes[j].px-h.cost)}<br><small>Realisasi ${fxSigned(h.gain)} · dividen ${fmt(h.div)}</small>`)}).join('')||'<p>Belum ada posisi saham.</p>'}<h3>Obligasi aktif</h3>${a.lots.map(l=>row(`${FXbonds[l.i][0]} #${l.id} · ${l.n} unit<br><small>Kupon G${l.next} · jatuh tempo G${l.end}</small>`,`${fmt(l.n*fxBid(l.i))}<br><button onclick="fxNav('b',${l.i})">Kelola →</button>`)).join('')||'<p>Belum ada obligasi aktif.</p>'}<h3>Riwayat transaksi</h3>${a.tx.map(x=>row(`G${x.t} · ${x.label}`,fxSigned(x.amount))).join('')||'<p>Belum ada transaksi.</p>'}`}
 if(fxTab==='n'){body=`<h2>Berita pasar</h2><p>Setiap kelipatan 4 giliran global, satu peristiwa mengubah harga. Untuk saham, dampaknya mengikuti sektor, dengan koreksi kecil menuju harga dasar. Perubahan harga saham dibatasi ±8% per event. Membuka bursa tidak mengubah harga.</p><p>Harga beli obligasi mengikuti kondisi event pasar terakhir dan risiko seri. Harga jual kembali memakai acuan yang sama, dikurangi sekitar 2% (dibulatkan, minimal $1 per unit). Risiko ini tidak mengurangi nominal saat jatuh tempo.</p>${m.news.map(x=>row(`G${x.t} · <b>${FXevents[x.k][0]}</b><br><small>${FXevents[x.k][1]}</small>`,'')).join('')||'<p>Pasar baru dibuka. Berita pertama terbit di G4.</p>'}`}
-$('#fxContent').innerHTML=`<div class="fxTop"><div><small>MONOPOLI STRATEGI NUSANTARA</small><h1>Bursa Nusantara</h1></div><button onclick="fxDialog().close()" aria-label="Tutup bursa">Tutup ×</button></div><div class="fxStrip">Giliran global <b>G${m.turn}</b> · Event berikutnya <b>G${4*(1+Math.floor(m.turn/4))}</b> · <span id="fxName"></span> · Saldo <b>${fmt(p.money)}</b></div><nav>${nav('s','Saham')}${nav('b','Obligasi')}${nav('p','Portofolio')}${nav('n','Berita')}</nav>${disabled?'<p>Mode baca · transaksi tersedia pada giliran pemain pemilik portofolio.</p>':''}${body}`;$('#fxName').textContent=p.name;if(document.getElementById('fxQty'))$('#fxQty').value=old}
+$('#fxContent').innerHTML=`<div class="fxTop"><div><small>MONOPOLI STRATEGI NUSANTARA</small><h1>Bursa Nusantara</h1></div><button onclick="fxDialog().close()" aria-label="Tutup bursa">Tutup ×</button></div><div class="fxStrip">Giliran global <b>G${m.turn}</b> · Event berikutnya <b>G${4*(1+Math.floor(m.turn/4))}</b> · <span id="fxName"></span> · Saldo <b>${fmt(p.money)}</b></div><nav>${nav('s','Saham')}${nav('b','Obligasi')}${nav('p','Portofolio')}${nav('n','Berita')}</nav>${disabled?'<p>Mode baca · transaksi tersedia pada giliran pemain pemilik portofolio.</p>':''}${body}`;$('#fxName').textContent=p.name;if(document.getElementById('fxQty'))$('#fxQty').value=old;fxUpdateTotals()}
 
 </script>
 <dialog id="propertyDialog" aria-labelledby="propTitle">
@@ -2595,5 +2612,317 @@ $('#fxContent').innerHTML=`<div class="fxTop"><div><small>MONOPOLI STRATEGI NUSA
 <p id="propSummary"></p><div id="propGroups"></div>
 </dialog>
 <dialog id="fxDialog" aria-label="Bursa Nusantara"><div id="fxContent"></div><div id="fxToasts" role="status" style="position:sticky;bottom:0"></div></dialog>
-<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a615a8d06cb51506',t:'MTc5NTgyOTk3Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a615a8d06cb51506',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a615a8d06cb51506',t:'MTc5NTgyOTk3Mg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a615a8d06cb51506',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a641046ea90990b2',t:'MTc5NjI4NDYxMg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a641046ea90990b2',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script>
+
+/* ================= CEO SHOWDOWN: BUSINESS MODE ================= */
+let BIZ=null;
+const BIZ_MAX_ROUNDS=8;
+const BIZ_ROLES={engineer:{name:'Insinyur Produk',icon:'🧑‍💻',cost:170,wage:28,revenue:35,desc:'Kembangkan produk & dorong pendapatan'},sales:{name:'Kepala Penjualan',icon:'📣',cost:155,wage:30,revenue:48,desc:'Perluas pelanggan dan penjualan'},finance:{name:'Analis Keuangan',icon:'📊',cost:180,wage:24,revenue:24,desc:'Optimalkan arus kas, biaya lebih rendah'}};
+const BIZ_MOODS=[{name:'Permintaan stabil',mult:1.00,icon:'⚖️'},{name:'Belanja konsumen naik',mult:1.14,icon:'📈'},{name:'Pasar melambat',mult:.88,icon:'🌧️'},{name:'Tren baru meledak',mult:1.22,icon:'🚀'},{name:'Persaingan harga ketat',mult:.94,icon:'🥊'}];
+function bizEsc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function bizMoney(n){return '$'+Math.round(n).toLocaleString('en-US')}
+function bizLog(msg){if(!BIZ)return;BIZ.log.unshift({round:BIZ.round,msg});BIZ.log=BIZ.log.slice(0,35)}
+function bizCompanyValue(c){const realAssets=(c.properties||[]).reduce((sum,i)=>{const t=BIZ?.board?.tiles?.[i];return sum+(t?(t.price||0)+(t.houseLevel||0)*115+(t.business?360:0):0)},0);return Math.max(100,Math.round(520+c.cash-(c.debt||0)+realAssets+c.product*210+c.brand*125+c.employees.length*125+(c.manager?230:0)+c.cumProfit*1.15))}
+function bizPrice(c){return Math.max(1,Math.round(bizCompanyValue(c)/Math.max(1,c.shares)))}
+function bizWealth(p){return p.cash-(p.debt||0)+p.holdings.reduce((n,q,i)=>n+q*bizPrice(BIZ.players[i].company),0)}
+function bizSnapshot(){
+ if(!BIZ)return null;
+ return {round:BIZ.round,turn:BIZ.turn,market:BIZ.market,nextMood:BIZ.nextMood,busy:BIZ.busy,finished:BIZ.finished,winner:BIZ.winner,log:BIZ.log,players:BIZ.players,rolled:BIZ.rolled,rolling:BIZ.rolling,dice:BIZ.dice,landing:BIZ.landing,pot:BIZ.pot,board:BIZ.board,selectedTile:BIZ.selectedTile};
+}
+function olSendBizStart(seat){olSafe(ONL.conns[seat],{t:'biz-start',me:seat,s:bizSnapshot()})}
+function bizSync(){if(!BIZ?.online||!BIZ.host||!ONL.on||BIZ.syncTimer)return;BIZ.syncTimer=setTimeout(()=>{BIZ.syncTimer=null;if(BIZ?.online&&BIZ.host)olSendAll({t:'biz-snap',s:bizSnapshot()})},80)}
+function bizClientStart(m){
+ ONL.me=m.me;BIZ={...m.s,online:true,host:false,processingSeat:null,timer:null,syncTimer:null,uiSelectedTile:null};
+ $('#setup').classList.add('hidden');$('#game').classList.add('hidden');$('#olLobby').classList.add('hidden');$('#ceoMode').classList.remove('hidden');olChatUI(true);bizRender();
+}
+function bizClientApply(snapshot){
+ if(!snapshot||!BIZ?.online||BIZ.host)return;
+ const localPick=BIZ.uiSelectedTile;BIZ={...snapshot,online:true,host:false,processingSeat:null,timer:null,syncTimer:null,uiSelectedTile:localPick};
+ if(localPick!=null)BIZ.selectedTile=localPick;bizRender();
+}
+function bizMayAct(p){
+ if(!p||p.isBot)return false;
+ if(!BIZ?.online)return true;
+ if(BIZ.host)return p.id===0||BIZ.processingSeat===p.id;
+ return p.id===ONL.me;
+}
+function bizRemoteRequest(action,extra={}){
+ if(!BIZ?.online||BIZ.host)return false;
+ if(bizMayAct(bizCurrent()))olNet({t:'biz-action',a:action,...extra});
+ return true;
+}
+function bizHostAction(c,m){
+ if(!BIZ?.online||!BIZ.host||!m||typeof m.a!=='string')return;
+ const seat=olSeatOf(c),p=BIZ.players[seat];if(seat==null||!p||p.isBot||seat!==BIZ.turn)return;
+ BIZ.processingSeat=seat;
+ try{
+  switch(m.a){
+   case 'roll':bizRoll();break;case 'bail':bizBailAndRoll();break;case 'jailpass':bizServeJailTurn();break;
+   case 'buyland':bizBuyLand(m.i);break;case 'dismiss':bizDismissLanding();break;case 'develop':bizDevelopProperty(m.i,m.kind);break;
+   case 'invest':bizInvest(m.kind);break;case 'hire':bizHire(m.kind);break;case 'manager':bizHireManager();break;case 'issue':bizIssue(m.qty);break;
+   case 'buy':bizBuy(m.company,m.offer,m.qty);break;case 'sell':bizSellShares(m.issuer,m.qty);break;case 'pass':bizPassTurn();break;
+  }
+ }finally{BIZ.processingSeat=null}
+}
+function bizStartGuard(){if(ONL.on&&!ONL.host){alert('Tunggu host memulai Mode CEO.');return false}return true}
+function startBusinessGame(){
+ if(!bizStartGuard())return;
+ const n=Math.max(2,Math.min(6,nPlayers));
+ const names=setupP.slice(0,n).map((p,i)=>(p.name||`Pemain ${i+1}`).trim()||`Pemain ${i+1}`);
+ const selectedBoard=BOARDS[selBoard],builtBoard=makeBoardTiles(selBoard),boardLayout=layout(selectedBoard.id,selectedBoard.n);
+ builtBoard.tiles.forEach(t=>{if(['chance','card','energy'].includes(t.type))t.name='Peristiwa Acak'});
+ BIZ={round:1,turn:0,market:BIZ_MOODS[0],nextMood:null,busy:false,finished:false,log:[],players:[],timer:null,syncTimer:null,online:!!ONL.on,host:!!ONL.host,processingSeat:null,uiSelectedTile:null,rolled:false,rolling:false,dice:null,landing:null,pot:0,board:{meta:selectedBoard,tiles:builtBoard.tiles,coords:boardLayout.coords,size:boardLayout.size,tw:boardLayout.tw,th:boardLayout.th,jail:builtBoard.jail}};
+ BIZ.players=names.map((name,i)=>({id:i,name,isBot:!!setupP[i].bot,remote:!!setupP[i].remote,avatar:PTOK[i]||'💼',color:PCOL[i]||'#22c55e',cash:1200,debt:0,position:0,properties:[],inJail:false,holdings:names.map((_,j)=>i===j?100:0),company:{name:`${name} Ventures`,founder:name,cash:620,debt:0,properties:[],shares:100,product:1,brand:0,employees:[],manager:false,cumProfit:0,lastProfit:0,research:0,offers:[]}}));
+ $('#setup').classList.add('hidden');$('#game').classList.add('hidden');$('#ceoMode').classList.remove('hidden');
+ bizLog('Bursa dibuka. Setiap pendiri memegang 100 saham awal dan menjadi CEO perusahaannya.');
+ bizLog('Strategi: tingkatkan produk, bangun merek, rekrut tim, terbitkan saham, atau investasikan uang pada rival.');
+ if(BIZ.online&&BIZ.host)olChatSys('👔 Host memulai Mode CEO Showdown.');
+ bizRender();
+ if(BIZ.online&&BIZ.host)Object.keys(ONL.conns).forEach(k=>olSendBizStart(+k));
+}
+function bizBackToSetup(){if(BIZ?.timer)clearTimeout(BIZ.timer);if(BIZ?.syncTimer)clearTimeout(BIZ.syncTimer);if(BIZ?.online&&ONL.on){if(ONL.host)olSendAll({t:'closed',reason:'Host mengakhiri Mode CEO.'});olTeardown()}BIZ=null;$('#ceoMode').classList.add('hidden');$('#game').classList.add('hidden');$('#setup').classList.remove('hidden')}
+function bizCurrent(){return BIZ&&BIZ.players[BIZ.turn]}
+function bizCanStartTurn(){const p=bizCurrent();return !!(BIZ&&!BIZ.finished&&!BIZ.busy&&p&&bizMayAct(p)&&!BIZ.rolled)}
+function bizCanAct(){const p=bizCurrent();return !!(BIZ&&!BIZ.finished&&!BIZ.busy&&p&&bizMayAct(p)&&BIZ.rolled)}
+function bizReserved(c){return c.offers.reduce((n,o)=>n+o.left,0)}
+function bizSettlePrice(){if(!BIZ)return;BIZ.players.forEach(p=>{p.company.price=bizPrice(p.company)})}
+function bizBoardHTML(){
+ const bd=BIZ.board,b=bd.meta,coords=bd.coords,pts=coords.map(c=>`${c.x*100},${c.y*100}`).join(' '),s=bd.size||.07,tw=bd.tw||s,th=bd.th||s;
+ const path=coords.length?`${pts} ${coords[0].x*100},${coords[0].y*100}`:'';
+ const pieceMap={};BIZ.players.forEach(p=>{(pieceMap[p.position]||(pieceMap[p.position]=[])).push(p)});
+ const tiles=bd.tiles.map((t,i)=>{const c=coords[i],players=pieceMap[i]||[],owned=t.owner!=null,owner=owned?BIZ.players[t.owner]:null,icon={start:'🏁',jail:'🔒',gotojail:'👮',parking:'🅿️',chance:'❗',card:'❗',energy:'❗',tax:'💸',station:'🚉',util:t.icon||'💡'}[t.type]||'🏙️';const bg=t.type==='start'?'#fce58d':t.type==='station'?'#d5e8f4':t.type==='util'?'#c5edf3':t.type==='tax'?'#f2d6d5':t.type==='chance'||t.type==='card'?'#e2d6f3':t.type==='jail'||t.type==='gotojail'?'#f4d2d2':'#e7f0df';const price=t.price?`$${Math.round(t.price)}`:'';const building=t.business?'🏢':(t.houseLevel?('🏠'.repeat(Math.min(3,t.houseLevel))+(t.houseLevel>3?'⁺':'')):'');const piece=players.map(q=>`<span class="biz-piece" title="${bizEsc(q.name)}">${q.avatar}</span>`).join('');return `<div class="biz-board-tile ${BIZ.landing?.index===i?'biz-landed':''} ${owned?'biz-owned':''}" onclick="bizSelectTile(${i})" style="left:${c.x*100}%;top:${c.y*100}%;width:${tw*100}%;height:${th*100}%;background:${bg};${owner?`--own:${owner.color};`:''}"><span class="biz-tile-icon">${icon}</span><span class="biz-tile-name">${bizEsc(t.name)}</span>${price?`<span class="biz-tile-cost">${price}</span>`:''}${building?`<span style="font-size:8px">${building}</span>`:''}${owner?`<span style="font-size:7px;color:${owner.color};font-weight:1000">${bizEsc(owner.name)}</span>`:''}<span class="biz-piece-row">${piece}</span></div>`}).join('');
+ const mood=BIZ.market||BIZ_MOODS[0];
+ return `<div class="biz-board-label"><b>🗺️ ${bizEsc(b.name)} · ${bd.tiles.length} petak</b><span>🎲 Posisi bidak & kepemilikan petak</span></div><div class="biz-board"><svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="${path}" fill="#16404a" fill-opacity=".42" stroke="#69c5ae" stroke-opacity=".7" stroke-width=".55" stroke-linejoin="round"/><polyline points="${path}" fill="none" stroke="#c1e3c9" stroke-opacity=".35" stroke-width=".22" stroke-dasharray=".7 .45"/></svg><div class="biz-board-center"><b>CEO SHOWDOWN</b><div class="biz-center-dice ${BIZ.rolling?'rolling':''}">${(BIZ.dice||[1,1]).map(n=>`<span class="die">${n}</span>`).join('')}</div><span>Ronde ${BIZ.round}/${BIZ_MAX_ROUNDS} · ${mood.icon} ${bizEsc(mood.name)}</span><span>Modal · saham · properti</span></div>${tiles}</div>`;
+}
+function bizLocalPlayer(){return BIZ?.online?BIZ.players[ONL.me]:bizCurrent()}
+function bizEstimatedRent(t,dice=7){
+ if(!t||t.owner==null)return 0;const owner=BIZ.players[t.owner];if(!owner||owner.inJail)return 0;
+ if(t.type==='station'){const n=BIZ.board.tiles.filter(x=>x.type==='station'&&x.owner===owner.id).length;return 35*Math.max(1,n)}
+ if(t.type==='util')return Math.max(20,dice*12);
+ if(t.type==='prop'){let rent=Math.max(t.rent||0,Math.round(t.price*.08));if(t.business)rent*=4;else rent*=1+2*(t.houseLevel||0);return rent}
+ return 0;
+}
+function bizPropertyActionsHTML(p,i){
+ const t=BIZ.board.tiles[i];if(!p||!t||t.owner!==p.id||t.type!=='prop')return '';
+ const c=p.company,level=t.houseLevel||0,hasBiz=!!t.business,houseCost=120+level*70,branchCost=320,can=bizCanAct();
+ const actions=[];
+ if(!hasBiz&&level<4)actions.push(`<button class="biz-action" onclick="bizDevelopProperty(${i},'house')" ${!can||c.cash<houseCost?'disabled':''}>🏠 Upgrade rumah ke level ${level+1}<small>Biaya ${bizMoney(houseCost)} · sewa saat lawan mendarat</small></button>`);
+ if(!hasBiz&&!level)actions.push(`<button class="biz-action" onclick="bizDevelopProperty(${i},'company')" ${!can||c.cash<branchCost?'disabled':''}>🏢 Bangun cabang perusahaan<small>Biaya ${bizMoney(branchCost)} · omzet rutin dan sewa</small></button>`);
+ if(hasBiz)actions.push('<div class="biz-muted">Sudah menjadi cabang perusahaan; jalur rumah tidak tersedia.</div>');
+ if(level>=4)actions.push('<div class="biz-muted">Rumah sudah mencapai level maksimum.</div>');
+ if(!can)actions.push('<div class="biz-muted">Pengembangan tersedia saat giliran CEO dan aksi giliran sudah terbuka.</div>');
+ return actions.length?`<div class="biz-action-grid" style="margin-top:8px">${actions.join('')}</div>`:'';
+}
+function bizTileInfoHTML(i){
+ const t=BIZ?.board?.tiles?.[i];if(!t)return '<div class="biz-muted">Petak tidak ditemukan.</div>';
+ const owner=t.owner==null?null:BIZ.players[t.owner],p=bizLocalPlayer(),rent=bizEstimatedRent(t),typeNames={prop:'Tanah / Properti',station:'Stasiun',util:'Utilitas',start:'START',jail:'Penjara',gotojail:'Ke Penjara',parking:'Rest Area',chance:'Peristiwa Acak',card:'Peristiwa Acak',energy:'Peristiwa Acak',tax:'Pajak'};
+ let detail='';
+ if(t.type==='prop'){
+  detail=`<div class="biz-data" style="margin-top:10px"><div class="biz-metric"><small>Harga beli</small><b>${bizMoney(t.price||0)}</b></div><div class="biz-metric"><small>Sewa dasar</small><b>${bizMoney(Math.max(t.rent||0,Math.round((t.price||0)*.08)))}</b></div><div class="biz-metric"><small>Pengembangan</small><b>${t.business?'🏢 Cabang perusahaan':`🏠 Rumah level ${t.houseLevel||0}/4`}</b></div><div class="biz-metric"><small>Sewa perkiraan saat ini</small><b>${owner?.inJail?'Tidak dipungut':bizMoney(rent)}</b></div></div>`;
+ }else if(t.type==='station')detail=`<div class="biz-data" style="margin-top:10px"><div class="biz-metric"><small>Harga beli</small><b>${bizMoney(t.price||0)}</b></div><div class="biz-metric"><small>Sewa perkiraan</small><b>${owner?.inJail?'Tidak dipungut':bizMoney(rent)}</b></div></div>`;
+ else if(t.type==='util')detail=`<div class="biz-data" style="margin-top:10px"><div class="biz-metric"><small>Harga beli</small><b>${bizMoney(t.price||0)}</b></div><div class="biz-metric"><small>Sewa perkiraan</small><b>${owner?.inJail?'Tidak dipungut':`${bizMoney(rent)} (bergantung dadu)`}</b></div></div>`;
+ else if(t.type==='gotojail')detail='<p class="biz-muted" style="margin-top:10px">CEO masuk penjara bisnis. Pada giliran berikutnya, bayar jaminan $100 untuk bergerak atau lewatkan gerak satu giliran dan tetap mengelola perusahaan.</p>';
+ else if(t.type==='jail')detail='<p class="biz-muted" style="margin-top:10px">Hanya berkunjung. Tidak ada efek khusus.</p>';
+ else if(['chance','card','energy'].includes(t.type))detail='<p class="biz-muted" style="margin-top:10px">Memicu peristiwa bisnis acak.</p>';
+ else if(t.type==='tax')detail=`<p class="biz-muted" style="margin-top:10px">Perusahaan membayar pajak ${bizMoney(t.amt||100)}.</p>`;
+ else if(t.type==='parking')detail=`<p class="biz-muted" style="margin-top:10px">Mengambil dana parkir yang terkumpul: ${bizMoney(BIZ.pot||0)}.</p>`;
+ else if(t.type==='start')detail='<p class="biz-muted" style="margin-top:10px">Saat melewati START, perusahaan menerima pemasukan $200.</p>';
+ let ownerLine=owner?`<p class="biz-muted" style="margin-top:10px">Pemilik: <b style="color:${owner.color}">${owner.avatar} ${bizEsc(owner.company.name)}</b>${owner.inJail?' · dipenjara — sewa tidak diterima':''}</p>`:'<p class="biz-muted" style="margin-top:10px">Belum dimiliki.</p>';
+ let buy='';if(!owner&&['prop','station','util'].includes(t.type)&&BIZ.landing?.index===i){buy=`<div class="biz-landing-actions"><button onclick="bizBuyLand(${i})" ${!bizCanAct()||p?.company.cash<t.price?'disabled':''}>🏢 Beli untuk perusahaan · ${bizMoney(t.price)}</button><button onclick="bizDismissLanding()">Lewati pembelian</button></div>`}
+ return `${ownerLine}${detail}${owner&&p?.id===owner.id?bizPropertyActionsHTML(p,i):''}${buy}`;
+}
+function bizTileInfoTitle(i){const t=BIZ?.board?.tiles?.[i];return `${t?.name||'Petak'} · ${({prop:'🏘️',station:'🚉',util:'💡',gotojail:'👮',jail:'🔒',chance:'❗',card:'❗',energy:'❗',tax:'💸',parking:'🅿️',start:'🏁'})[t?.type]||'📍'}`}
+function bizOpenTileInfo(i){
+ if(!BIZ)return;BIZ.infoTile=i;$('#bizTileInfoTitle').textContent=bizTileInfoTitle(i);
+ $('#bizTileInfoBody').innerHTML=`<div class="biz-muted">${bizEsc(({prop:'Properti',station:'Stasiun',util:'Utilitas',gotojail:'Ke Penjara',jail:'Penjara',chance:'Peristiwa Acak',card:'Peristiwa Acak',energy:'Peristiwa Acak',tax:'Pajak',parking:'Rest Area',start:'START'})[BIZ.board.tiles[i]?.type]||'Petak papan')}</div>${bizTileInfoHTML(i)}`;
+ $('#bizTileInfoModal').style.display='flex';
+}
+function bizCloseTileInfo(){$('#bizTileInfoModal').style.display='none'}
+function bizMyPropertiesHTML(p){
+ if(!p)return '<div class="biz-muted">Belum ada CEO yang dapat ditampilkan.</div>';
+ const assets=BIZ.board.tiles.map((t,i)=>({t,i})).filter(x=>x.t.owner===p.id&&['prop','station','util'].includes(x.t.type));
+ if(!assets.length)return `<div class="biz-muted">${bizEsc(p.company.name)} belum memiliki properti. Tanah, stasiun, dan utilitas yang dibeli akan muncul di sini.</div>`;
+ return `<div class="biz-muted">${bizEsc(p.company.name)} · kas perusahaan ${bizMoney(p.company.cash)} · ${assets.length} aset. Pengembangan hanya dapat dilakukan pada giliran CEO.</div><div style="display:grid;gap:10px;margin-top:12px">${assets.map(({t,i})=>`<article class="biz-panel" style="padding:12px"><div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start"><div><b>${t.type==='prop'?'🏘️':t.type==='station'?'🚉':'💡'} ${bizEsc(t.name)}</b><div class="biz-muted">${t.type==='prop'?(t.business?'Cabang perusahaan':`Rumah level ${t.houseLevel||0}/4`):t.type==='station'?'Stasiun':'Utilitas'} · beli ${bizMoney(t.price||0)} · sewa perkiraan ${p.inJail?'tidak dipungut':bizMoney(bizEstimatedRent(t))}</div></div><button class="biz-action" onclick="bizOpenTileInfo(${i})">ℹ️ Info</button></div>${bizPropertyActionsHTML(p,i)}</article>`).join('')}</div>`;
+}
+function bizMyPropertiesButtonHTML(){const p=bizLocalPlayer(),n=p?BIZ.board.tiles.filter(t=>t.owner===p.id&&['prop','station','util'].includes(t.type)).length:0;return `<button id="bizMyPropertiesButton" class="biz-action" style="padding:5px 9px;font-size:11px" onclick="bizOpenMyProperties()">🏘️ Properti Saya (${n})</button>`}
+function bizOpenMyProperties(){if(!BIZ)return;const p=bizLocalPlayer();$('#bizMyPropertiesContent').innerHTML=bizMyPropertiesHTML(p);$('#bizMyPropertiesModal').style.display='flex'}
+function bizCloseMyProperties(){$('#bizMyPropertiesModal').style.display='none'}
+
+function bizSelectTile(i){if(!BIZ)return;BIZ.selectedTile=i;if(BIZ.online&&!BIZ.host)BIZ.uiSelectedTile=i;bizRender();bizOpenTileInfo(i)}
+function bizLandingHTML(p){
+ if(!BIZ.rolled)return '';
+ const L=BIZ.landing;if(!L)return `<div class="biz-landing"><b>🎲 Langkah selesai</b><div class="biz-muted">Kamu bisa lanjutkan strategi CEO.</div></div>`;
+ const t=BIZ.board.tiles[L.index],owner=t.owner!=null?BIZ.players[t.owner]:null;
+ let text=`Berhenti di <b>${bizEsc(t.name)}</b>.`;
+ let control='';
+ if(['prop','station','util'].includes(t.type)){
+  if(!owner){text+=` Petak ini belum dimiliki. Harga ${bizMoney(t.price)} dari kas perusahaan.`;control=`<button onclick="bizBuyLand(${L.index})" ${p.company.cash<t.price?'disabled':''}>🏢 Beli untuk perusahaan · ${bizMoney(t.price)}</button><button onclick="bizDismissLanding()">Lewati pembelian</button>`}
+  else if(owner.id===p.id)text+=' Aset ini dimiliki perusahaanmu.';else if(owner.inJail)text+=` Tidak ada sewa; CEO ${bizEsc(owner.name)} sedang dipenjara.`;else text+=` Perusahaanmu membayar sewa ${bizMoney(L.rent||0)} ke perusahaan ${bizEsc(owner.name)}.`;
+ }else if(t.type==='start')text+=' Gaji START sudah diterima.';
+ else if(t.type==='parking')text+=' Dana parkir dibagikan.';
+ else if(t.type==='jail')text+=' Hanya berkunjung—lanjutkan bisnis.';
+ else if(t.type==='gotojail')text+=' Kamu dikirim ke penjara bisnis.';
+ else if(t.type==='tax')text+=' Pajak bisnis telah dibayar.';
+ else if(['chance','card','energy'].includes(t.type))text+=' Peluang bisnis telah diproses.';
+ return `<div class="biz-landing"><b>📍 Petak tujuan</b><div style="margin-top:4px">${text}</div>${control?`<div class="biz-landing-actions">${control}</div>`:''}</div>`;
+}
+function bizSelectedDevelopmentHTML(p){
+ if(!bizCanAct())return '';
+ const i=BIZ.selectedTile,t=BIZ.board.tiles[i];if(!Number.isInteger(i)||!t||t.type!=='prop'||t.owner!==p.id)return '';
+ const c=p.company,houseLevel=t.houseLevel||0,hasBiz=!!t.business;
+ const houseCost=120+houseLevel*70,branchCost=320;
+ return `<div class="biz-landing"><b>🏗️ Kembangkan aset perusahaan · ${bizEsc(t.name)}</b><div class="biz-muted" style="margin-top:4px">${hasBiz?'Cabang perusahaan memberi omzet rutin dan sewa tinggi.':houseLevel?`Rumah level ${houseLevel}: tidak menghasilkan omzet rutin; menunggu lawan mendarat untuk mendapat sewa lebih tinggi.`:'Pilih rumah atau cabang perusahaan. Rumah hanya menghasilkan sewa saat lawan mendarat; cabang perusahaan menghasilkan omzet rutin dan sewa.'}</div><div class="biz-landing-actions">${!hasBiz&&houseLevel<4?`<button onclick="bizDevelopProperty(${i},'house')" ${c.cash<houseCost?'disabled':''}>🏠 Bangun rumah level ${houseLevel+1} · ${bizMoney(houseCost)}</button>`:''}${!hasBiz&&!houseLevel?`<button onclick="bizDevelopProperty(${i},'company')" ${c.cash<branchCost?'disabled':''}>🏢 Bangun cabang perusahaan · ${bizMoney(branchCost)}</button>`:''}${hasBiz?'<span class="biz-muted">Situs ini sudah menjadi cabang perusahaan; jalur rumah terkunci.</span>':''}${houseLevel>=4?'<span class="biz-muted">Rumah sudah mencapai level maksimum.</span>':''}</div><div class="biz-muted" style="margin-top:5px">Aksi pengembangan memakai satu aksi CEO ronde ini. Petak dan bangunan tercatat sebagai aset perusahaan.</div></div>`;
+}
+function bizDevelopProperty(i,kind){
+ if(bizRemoteRequest('develop',{i,kind}))return;const p=bizNeedActor();if(!p)return;const t=BIZ.board.tiles[i],c=p.company;if(!t||t.type!=='prop'||t.owner!==p.id)return;
+ if(kind==='house'){const level=t.houseLevel||0,cost=120+level*70;if(t.business||level>=4||c.cash<cost)return;c.cash-=cost;t.houseLevel=level+1;bizCommit(`🏠 ${p.name} membangun rumah level ${t.houseLevel} di ${t.name}. Tidak ada omzet rutin; perusahaan memperoleh sewa lebih tinggi saat lawan mendarat.`)}
+ else if(kind==='company'){if(t.business||(t.houseLevel||0)>0||c.cash<320)return;c.cash-=320;t.business=true;bizCommit(`🏢 ${p.name} membangun cabang perusahaan di ${t.name}. Cabang menambah omzet rutin dan sewa saat pesaing mendarat.`)}
+}
+function bizBoardEvent(p,t){
+ if(t.type==='start'){bizLog(`🏁 ${p.company.name} mendarat di START.`)}
+ else if(t.type==='tax'){const fee=t.amt||100,paid=Math.min(p.company.cash,fee);p.company.cash-=paid;p.company.debt+=(fee-paid);BIZ.pot+=paid;const debtNote=paid<fee?` · utang perusahaan ${bizMoney(fee-paid)}`:'';bizLog(`💸 ${p.company.name} membayar pajak perusahaan ${bizMoney(fee)}${debtNote}.`)}
+ else if(t.type==='parking'){const prize=BIZ.pot;BIZ.pot=0;p.company.cash+=prize;bizLog(`🅿️ ${p.company.name} mengambil dana parkir ${bizMoney(prize)}.`)}
+ else if(t.type==='gotojail'){p.inJail=true;p.position=BIZ.board.jail>=0?BIZ.board.jail:BIZ.board.tiles.findIndex(x=>x.type==='jail');bizLog(`👮 ${p.name} terkena pemeriksaan dan masuk penjara bisnis. Bayar jaminan atau lewatkan gerak di giliran berikutnya.`)}
+ else if(t.type==='chance'||t.type==='card'||t.type==='energy'){
+  const roll=Math.random();
+  if(roll<.34){p.company.cash+=150;bizLog(`🎁 ${p.company.name} mendapat peluang usaha dan bonus kas ${bizMoney(150)}.`)}
+  else if(roll<.68){p.company.cash+=120;p.company.brand++;bizLog(`📣 Peluang pasar menambah kas ${p.company.name} ${bizMoney(120)} dan memperkuat merek.`)}
+  else{const fee=90,paid=Math.min(p.company.cash,fee);p.company.cash-=paid;p.company.debt+=(fee-paid);bizLog(`🧾 Audit ringan: ${p.company.name} membayar ${bizMoney(fee)}.`)}
+ }
+}
+function bizResolveBoardLanding(p,index,diceTotal){
+ const t=BIZ.board.tiles[index];BIZ.landing={index,diceTotal,rent:0};
+ if(['prop','station','util'].includes(t.type)&&t.owner!=null&&t.owner!==p.id){
+  const owner=BIZ.players[t.owner];
+  if(owner.inJail){BIZ.landing.rent=0;bizLog(`🔒 ${owner.name} sedang dipenjara; perusahaan ${owner.company.name} tidak menerima sewa untuk ${t.name}.`)}
+  else{
+   let rent;
+   if(t.type==='station'){const count=BIZ.board.tiles.filter(x=>x.type==='station'&&x.owner===owner.id).length;rent=35*Math.max(1,count)}
+   else if(t.type==='util')rent=Math.max(20,diceTotal*12);
+   else{rent=Math.max(t.rent||0,Math.round(t.price*.08));if(t.business)rent*=4;else rent*=1+2*(t.houseLevel||0)}
+   const payer=p.company,receiver=owner.company,paid=Math.min(payer.cash,rent);payer.cash-=paid;payer.debt+=(rent-paid);receiver.cash+=paid;BIZ.landing.rent=rent;
+   bizLog(`💵 ${p.company.name} membayar sewa perusahaan ${bizMoney(rent)} kepada ${owner.company.name} untuk ${t.name}${paid<rent?` (utang perusahaan ${bizMoney(rent-paid)})`:''}.`)
+  }
+ }else if(t.type==='prop'||t.type==='station'||t.type==='util'){
+  if(t.owner===p.id)bizLog(`🏘️ ${p.name} mendarat di aset miliknya: ${t.name}.`)
+  else bizLog(`🏠 ${p.name} menemukan ${t.name} belum dimiliki; beli sebagai aset pribadi atau lewati.`)
+ }else bizBoardEvent(p,t);
+}
+function bizRollCore(p,finalDice=null){
+ if(!BIZ||!p)return;
+ if(p.inJail){BIZ.rolled=true;BIZ.landing=null;p.inJail=false;bizLog(`🔒 ${p.name} menjalani satu giliran pemeriksaan tanpa bergerak; status bebas.`);return}
+ const d1=finalDice?.[0]||1+Math.floor(Math.random()*6),d2=finalDice?.[1]||1+Math.floor(Math.random()*6),steps=d1+d2,old=p.position,n=BIZ.board.tiles.length,next=(old+steps)%n;
+ BIZ.dice=[d1,d2];if(next<old){p.company.cash+=200;bizLog(`🏁 ${p.company.name} melewati START dan menerima pemasukan ${bizMoney(200)}.`)}p.position=next;BIZ.rolled=true;bizLog(`🎲 ${p.name} melempar dua dadu dan bergerak ke ${BIZ.board.tiles[next].name}.`);bizResolveBoardLanding(p,next,steps);
+}
+const bizDiceWait=ms=>new Promise(resolve=>setTimeout(resolve,ms));
+async function bizAnimateRoll(p,holdForBot=false){
+ if(!BIZ||!p)return;BIZ.busy=true;BIZ.rolling=true;
+ for(let frame=0;frame<8;frame++){BIZ.dice=[1+Math.floor(Math.random()*6),1+Math.floor(Math.random()*6)];bizRender();await bizDiceWait(55)}
+ const finalDice=[...BIZ.dice];BIZ.rolling=false;bizRollCore(p,finalDice);BIZ.busy=holdForBot;bizRender();
+}
+function bizRoll(){if(bizRemoteRequest('roll'))return;if(!bizCanStartTurn())return;bizAnimateRoll(bizCurrent()).catch(e=>console.error(e))}
+function bizBailAndRoll(){if(bizRemoteRequest('bail'))return;if(!bizCanStartTurn())return;const p=bizCurrent();if(!p.inJail)return;if(p.cash<100){bizLog('Uang pribadi tidak cukup untuk jaminan $100; lewati gerak satu giliran.');bizRender();return}p.cash-=100;p.inJail=false;bizLog(`🔓 ${p.name} membayar jaminan bisnis $100.`);bizAnimateRoll(p).catch(e=>console.error(e))}
+function bizServeJailTurn(){if(bizRemoteRequest('jailpass'))return;if(!bizCanStartTurn())return;const p=bizCurrent();if(!p.inJail)return;p.inJail=false;BIZ.rolled=true;BIZ.landing=null;bizLog(`🔒 ${p.name} melewatkan gerak satu giliran pemeriksaan, tetapi tetap dapat mengelola perusahaannya.`);bizRender()}
+function bizBuyLand(i){if(bizRemoteRequest('buyland',{i}))return;const p=bizNeedActor();if(!p||!BIZ.landing||BIZ.landing.index!==i)return;const t=BIZ.board.tiles[i],c=p.company;if(!['prop','station','util'].includes(t.type)||t.owner!=null||c.cash<t.price)return;c.cash-=t.price;t.owner=p.id;t.houseLevel=0;t.business=false;c.properties.push(i);BIZ.selectedTile=i;bizLog(`🏢 ${c.name} membeli ${t.name} seharga ${bizMoney(t.price)} sebagai aset perusahaan.`);bizRender()}
+function bizDismissLanding(){if(bizRemoteRequest('dismiss'))return;if(!bizCanAct())return;BIZ.landing=null;bizRender()}
+function bizRender(){
+ if(!BIZ)return;bizSettlePrice();const p=bizCurrent();
+ const strip=BIZ.players.map((q,i)=>`<div class="biz-stat ${BIZ.finished&&i===BIZ.winner?'biz-winner':''}"><small>${i===BIZ.turn&&!BIZ.finished?'🎯 AKSI SEKARANG':BIZ.finished&&i===BIZ.winner?'🏆 CEO JUARA':'CEO · '+bizEsc(q.name)}</small><b>${bizMoney(bizWealth(q))}</b><small>kekayaan bersih · kas pribadi ${bizMoney(q.cash)}</small></div>`).join('');
+ $('#bizScoreStrip').innerHTML=strip;
+ const mood=BIZ.market||BIZ_MOODS[0];
+ const banner=BIZ.finished?`🏆 Permainan selesai setelah ${BIZ_MAX_ROUNDS} ronde. Juara bisnis: ${bizEsc(BIZ.players[BIZ.winner].name)} dengan kekayaan bersih ${bizMoney(bizWealth(BIZ.players[BIZ.winner]))}.`:`Ronde ${BIZ.round} / ${BIZ_MAX_ROUNDS} · ${mood.icon} ${mood.name} (${mood.mult>1?'+':''}${Math.round((mood.mult-1)*100)}% permintaan)${BIZ.online?` · 🌐 Room ${bizEsc(ONL.code)}`:''}${BIZ.busy?' · Pasar sedang memproses…':p?` · Giliran ${bizEsc(p.name)}${p.isBot?' · AI sedang menganalisis pasar':(BIZ.online&&!bizMayAct(p)?' · menunggu pemain online':'')}`:''}`;
+ $('#bizBanner').textContent=banner;
+ $('#bizBoard').innerHTML=bizBoardHTML();
+ $('#bizCompanies').innerHTML=BIZ.players.map((q,i)=>{
+  const c=q.company,price=bizPrice(c),held=q.holdings[i],pct=(held/c.shares*100)||0;
+  const revenue=bizRevenueEstimate(c),workers=c.employees.map(e=>`<span class="biz-chip">${e.icon} ${e.name}</span>`).join('')+(c.manager?'<span class="biz-chip">🧑‍💼 Manajer · aktif</span>':'')||'<span class="biz-chip">Tim belum direkrut</span>';
+  const offers=bizReserved(c);
+  return `<article class="biz-company ${!BIZ.finished&&i===BIZ.turn?'is-active':''}" style="--biz-color:${q.color}"><h3>${bizEsc(c.name)}</h3><div class="biz-founder">${q.avatar} CEO & pendiri: <b>${bizEsc(q.name)}</b>${q.isBot?' · AI':''}</div><div class="biz-data"><div class="biz-metric"><small>Kas perusahaan</small><b>${bizMoney(c.cash)}</b></div><div class="biz-metric"><small>Harga saham</small><b>${bizMoney(price)}</b></div><div class="biz-metric"><small>Valuasi pasar</small><b>${bizMoney(bizCompanyValue(c))}</b></div><div class="biz-metric"><small>Saham beredar</small><b>${c.shares} · ${pct.toFixed(0)}% CEO</b></div><div class="biz-metric"><small>Produk & merek</small><b>⚙️ ${c.product} · ✨ ${c.brand}</b></div><div class="biz-metric"><small>Aset papan perusahaan</small><b>🏘️ ${(c.properties||[]).length} petak</b></div><div class="biz-metric"><small>Proyeksi omzet/ronde</small><b>${bizMoney(revenue)}</b></div><div class="biz-metric"><small>Utang perusahaan</small><b>${bizMoney(c.debt||0)}</b></div></div><div class="biz-holdings">Portofolio: ${(q.holdings.map((n,j)=>n?`${n} lembar ${bizEsc(BIZ.players[j].company.name)}${j===i?' (sendiri)':''}`:null).filter(Boolean).join(' · '))||'Belum punya saham'}<br>${offers?`Penawaran publik tersisa: ${offers} saham`:''}</div><div class="biz-staff">${workers}</div></article>`
+ }).join('');
+ $('#bizActive').innerHTML=BIZ.finished?`<div class="biz-panel biz-active"><div class="biz-panel-title">🏁 Hasil akhir</div><h3>${bizEsc(BIZ.players[BIZ.winner].name)} menang!</h3><div class="biz-muted">Nilai perusahaan, portofolio saham, serta uang pribadi sudah dihitung.</div><button class="biz-action primary" style="width:100%;margin-top:12px" onclick="startBusinessGame()">🔄 Main lagi</button><button class="biz-action" style="width:100%;margin-top:7px" onclick="bizBackToSetup()">Kembali ke menu</button></div>`:bizActiveHTML(p);
+ $('#bizMarket').innerHTML=bizMarketHTML(p);
+ $('#bizLog').innerHTML=BIZ.log.map(x=>`<p><b>R${x.round}</b> · ${x.msg}</p>`).join('');
+ if(p&&p.isBot&&(!BIZ.online||BIZ.host)&&!BIZ.finished&&!BIZ.busy&&!BIZ.timer){BIZ.timer=setTimeout(()=>{BIZ.timer=null;bizBotAct()},850)}
+ if($('#bizMyPropertiesModal').style?.display==='flex')$('#bizMyPropertiesContent').innerHTML=bizMyPropertiesHTML(bizLocalPlayer());
+ if($('#bizTileInfoModal').style?.display==='flex'&&BIZ.infoTile!=null){$('#bizTileInfoTitle').textContent=bizTileInfoTitle(BIZ.infoTile);$('#bizTileInfoBody').innerHTML=bizTileInfoHTML(BIZ.infoTile)}
+ if(BIZ.online&&BIZ.host)bizSync();
+}
+function bizRevenueEstimate(c){const branches=(c.properties||[]).filter(i=>BIZ.board.tiles[i]?.business).length;return 90+c.product*55+c.brand*34+c.employees.reduce((s,e)=>s+e.revenue,0)+(c.manager?72:0)+branches*105}
+function bizActiveHTML(p){
+ if(!p)return '';
+ const c=p.company,can=bizCanAct();
+ if(!BIZ.rolled){
+  if(p.inJail)return `<div class="biz-panel biz-active"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><div class="biz-panel-title">🔒 Pemeriksaan bisnis</div>${bizMyPropertiesButtonHTML()}</div><h3>${p.avatar} ${bizEsc(p.name)}</h3><div class="biz-muted">Pilih: bayar jaminan $100 untuk melempar dadu, atau lewatkan gerak satu giliran dan tetap jalankan bisnis.</div><div class="biz-action-grid"><button class="biz-action primary" onclick="bizBailAndRoll()" ${BIZ.busy||p.cash<100?'disabled':''}>🔓 Bayar jaminan $100<small>lalu lempar dan bergerak</small></button><button class="biz-action" onclick="bizServeJailTurn()" ${BIZ.busy?'disabled':''}>🕒 Lewati gerak<small>tetap boleh lakukan aksi CEO</small></button></div></div>`;
+  return `<div class="biz-panel biz-active"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><div class="biz-panel-title">🎲 Giliran di papan</div>${bizMyPropertiesButtonHTML()}</div><h3>${p.avatar} ${bizEsc(p.name)}</h3><div class="biz-muted">Kas pribadi ${bizMoney(p.cash)} · utang ${bizMoney(p.debt||0)} · perusahaan ${bizEsc(c.name)} (${bizMoney(c.cash)} kas).</div><div style="text-align:center;padding:9px"><div class="biz-dice ${BIZ.rolling?'rolling':''}">${(BIZ.dice||[1,1]).map(n=>`<span class="die">${n}</span>`).join('')}</div></div><button class="biz-action primary" style="width:100%;text-align:center" onclick="bizRoll()" ${BIZ.busy?'disabled':''}>🎲 LEMPAR DADU & BERGERAK<small>Mendarat di tanah, stasiun, pajak, atau peluang. Setelah itu pilih aksi CEO.</small></button><div class="biz-muted" style="margin-top:8px">Mendarat di START memberi $200. Petak tanah/stasiun/utilitas bisa dibeli atau memungut sewa.</div></div>`;
+ }
+ const cash=c.cash,offers=c.offers.reduce((s,o)=>s+o.left,0),room=Math.max(0,250-c.shares-offers),staffRoom=c.employees.length<4;
+ const button=(title,sub,fn,disabled=false,klass='')=>`<button class="biz-action ${klass}" onclick="${fn}" ${disabled?'disabled':''}>${title}<small>${sub}</small></button>`;
+ return `<div class="biz-panel biz-active"><div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><div class="biz-panel-title">🎯 Giliran CEO ${BIZ.dice?`<span class="biz-dice-mini ${BIZ.rolling?'rolling':''}">${BIZ.dice.map(n=>`<span class="die">${n}</span>`).join('')}</span>`:''}</div>${bizMyPropertiesButtonHTML()}</div><h3>${p.avatar} ${bizEsc(p.name)}</h3><div class="biz-muted">Memimpin ${bizEsc(c.name)} · Kas pribadi ${bizMoney(p.cash)} · Utang ${bizMoney(p.debt||0)} · Kas perusahaan ${bizMoney(c.cash)}</div>${bizLandingHTML(p)}${bizSelectedDevelopmentHTML(p)}${bizShareSaleHTML(p)}<div class="biz-panel-title" style="margin-top:12px">Pilih satu aksi CEO</div><div class="biz-action-grid">${button('⚙️ Kembangkan produk','Biaya $180 · nilai & omzet naik','bizInvest(\'product\')',!can||cash<180,'primary')}${button('📣 Kampanye pemasaran','Biaya $125 · bangun merek','bizInvest(\'marketing\')',!can||cash<125)}${button('🔎 Riset pasar','Biaya $90 · bonus pendapatan ronde ini','bizInvest(\'research\')',!can||cash<90)}${button('🧑‍💼 Rekrut manajer','Biaya $300 · gaji $55/ronde','bizHireManager()',!can||cash<300||c.manager)}${Object.entries(BIZ_ROLES).map(([k,r])=>button(`${r.icon} ${r.name}`,`Biaya ${bizMoney(r.cost)} · gaji ${bizMoney(r.wage)}/ronde`,`bizHire('${k}')`,!can||cash<r.cost||!staffRoom)).join('')}${[10,20,30].map(n=>button(`📈 Terbitkan ${n} saham`,`Modal masuk saat investor membeli · ${room} slot tersedia`,`bizIssue(${n})`,!can||room<n)).join('')}</div><button class="biz-action" style="width:100%;margin-top:8px" onclick="bizPassTurn()" ${can?'':'disabled'}>⏭️ Lewati aksi & lanjutkan giliran</button><div class="biz-muted" style="margin-top:8px">Penerbitan saham menambah modal saat dibeli investor dan mengurangi persentase CEO. Tanah/stasiun menjadi aset pribadi terpisah; uang sewa masuk ke pemilik.</div></div>`;
+}
+function bizMarketHTML(p){
+ const offers=[];BIZ.players.forEach((q,i)=>q.company.offers.forEach((o,j)=>{if(o.left>0&&i!==p?.id)offers.push({q,i,o,j})}));
+ return `<div class="biz-panel"><div class="biz-panel-title">📊 Bursa · penawaran saham</div>${offers.length?offers.map(({q,i,o,j})=>`<div class="biz-offer"><b>${bizEsc(q.company.name)}</b> <span class="biz-muted">· CEO ${bizEsc(q.name)}</span><br>${bizMoney(o.price)}/saham · ${o.left} tersedia · kedaluwarsa ronde ${o.expires}<div class="biz-buyrow">${[1,5,10].filter(n=>n<=o.left).map(n=>`<button class="biz-buy" onclick="bizBuy(${i},${j},${n})" ${!bizCanAct()||p.cash<n*o.price?'disabled':''}>Beli ${n} · ${bizMoney(n*o.price)}</button>`).join('')}<button class="biz-buy" onclick="bizBuy(${i},${j},${o.left})" ${!bizCanAct()||p.cash<o.left*o.price?'disabled':''}>Beli semua · ${bizMoney(o.left*o.price)}</button></div></div>`).join(''):'<div class="biz-muted">Belum ada saham yang ditawarkan. CEO dapat menerbitkan saham pada gilirannya.</div>'}<div class="biz-muted" style="margin-top:7px">Investasi saham memakai satu aksi giliran. Pembayaran masuk ke kas perusahaan penerbit.</div></div>`;
+}
+function bizNeedActor(){if(!bizCanAct()){return null}return bizCurrent()}
+function bizCommit(msg){bizLog(msg);bizAdvance()}
+function bizSpend(c,amount){if(c.cash<amount){bizLog(`Kas perusahaan ${c.name} belum cukup untuk membayar ${bizMoney(amount)}.`);bizRender();return false}c.cash-=amount;return true}
+function bizInvest(type){if(bizRemoteRequest('invest',{kind:type}))return;const p=bizNeedActor();if(!p)return;const c=p.company;
+ if(type==='product'){if(!bizSpend(c,180))return;c.product++;bizCommit(`⚙️ ${p.name} mendanai pengembangan produk ${c.name}. Tingkat produk kini ${c.product}.`)}
+ else if(type==='marketing'){if(!bizSpend(c,125))return;c.brand++;bizCommit(`📣 ${p.name} meluncurkan kampanye pemasaran. Merek ${c.name} makin kuat.`)}
+ else if(type==='research'){if(!bizSpend(c,90))return;c.research++;bizCommit(`🔎 ${p.name} berinvestasi dalam riset pasar. Perusahaan mendapat bonus pendapatan operasi berikutnya.`)}
+}
+function bizHire(role){if(bizRemoteRequest('hire',{kind:role}))return;const p=bizNeedActor();if(!p)return;const c=p.company,r=BIZ_ROLES[role];if(!r||c.employees.length>=4||!bizSpend(c,r.cost))return;c.employees.push({...r,role});bizCommit(`${r.icon} ${p.name} merekrut ${r.name} untuk ${c.name}. Biaya gaji ${bizMoney(r.wage)} per ronde.`)}
+function bizHireManager(){if(bizRemoteRequest('manager'))return;const p=bizNeedActor();if(!p)return;const c=p.company;if(c.manager||!bizSpend(c,300))return;c.manager=true;bizCommit(`🧑‍💼 ${p.name} menunjuk manajer profesional. Perusahaan mendapat efisiensi dan bonus omzet.`)}
+function bizIssue(n){if(bizRemoteRequest('issue',{qty:n}))return;const p=bizNeedActor();if(!p)return;const c=p.company,room=250-c.shares-bizReserved(c);if(n>room){bizLog('Jumlah saham melebihi batas penerbitan.');bizRender();return}const price=bizPrice(c);c.offers.push({left:n,price,expires:BIZ.round+3});bizCommit(`📈 ${p.name} menerbitkan ${n} saham ${c.name} seharga ${bizMoney(price)} per lembar. Modal masuk saat investor membeli.`)}
+function bizBuy(companyId,offerId,qty){if(bizRemoteRequest('buy',{company:companyId,offer:offerId,qty}))return;const p=bizNeedActor(),seller=BIZ.players[companyId];if(!p||!seller||companyId===p.id)return;const c=seller.company,o=c.offers[offerId];if(!o||o.left<qty)return;const cost=o.price*qty;if(p.cash<cost){bizLog(`${p.name} belum memiliki uang pribadi yang cukup untuk membeli saham.`);bizRender();return}p.cash-=cost;c.cash+=cost;p.holdings[companyId]+=qty;c.shares+=qty;o.left-=qty;bizCommit(`💹 ${p.name} membeli ${qty} saham ${c.name} seharga ${bizMoney(cost)}. Modal perusahaan bertambah.`)}
+function bizSellShares(issuerId,qty){
+ if(bizRemoteRequest('sell',{issuer:issuerId,qty}))return;const p=bizNeedActor(),issuer=BIZ.players[issuerId];if(!p||!issuer||!Number.isInteger(qty)||qty<1)return;
+ const c=issuer.company,owned=p.holdings[issuerId]||0,price=bizPrice(c),proceeds=price*qty;
+ if(qty>owned||c.shares-qty<10||c.cash<proceeds){bizLog(`Penjualan gagal: cek jumlah saham, batas minimum 10 saham beredar, atau kas ${c.name}.`);bizRender();return}
+ c.cash-=proceeds;p.cash+=proceeds;p.holdings[issuerId]-=qty;c.shares-=qty;
+ bizCommit(`💵 ${p.name} menjual ${qty} saham ${c.name} kembali ke perusahaan seharga ${bizMoney(proceeds)} (${bizMoney(price)}/saham). Keuntungan terealisasi menjadi uang pribadi.`)
+}
+function bizShareSaleHTML(p){
+ if(!bizCanAct())return '';
+ const rows=p.holdings.map((owned,i)=>({owned,i,issuer:BIZ.players[i]})).filter(x=>x.owned>0).map(({owned,i,issuer})=>{
+  const c=issuer.company,price=bizPrice(c),max=Math.min(owned,c.shares-10),qs=[...new Set([1,5,10,max].filter(n=>n>0&&n<=max))];
+  return `<div class="biz-offer"><b>💵 ${bizEsc(c.name)}</b> <span class="biz-muted">· ${owned} saham milikmu · harga ${bizMoney(price)}/saham</span><div class="biz-buyrow">${qs.map(n=>`<button class="biz-buy" onclick="bizSellShares(${i},${n})" ${c.cash<price*n?'disabled':''}>Jual ${n} · +${bizMoney(price*n)}</button>`).join('')}</div><div class="biz-muted">Kas perusahaan: ${bizMoney(c.cash)} · minimum 10 saham tetap beredar</div></div>`
+ }).join('');
+ return `<div class="biz-panel"><div class="biz-panel-title">💸 Jual saham · realisasikan keuntungan</div>${rows||'<div class="biz-muted">Kamu belum memiliki saham yang bisa dijual.</div>'}<div class="biz-muted" style="margin-top:7px">Saham dijual kembali ke perusahaan penerbit pada harga pasar saat ini. Hasil penjualan masuk ke uang pribadimu; transaksi memakai satu aksi CEO.</div></div>`;
+}
+function bizPassTurn(){if(bizRemoteRequest('pass'))return;const p=bizNeedActor();if(!p)return;bizLog(`${p.name} memilih mengamati pasar tanpa aksi investasi.`);bizAdvance()}
+function bizAdvance(){if(!BIZ||BIZ.finished||!BIZ.rolled)return;BIZ.turn++;BIZ.rolled=false;BIZ.rolling=false;BIZ.dice=null;BIZ.landing=null;BIZ.selectedTile=null;if(BIZ.turn>=BIZ.players.length){bizSettleRound();return}bizRender()}
+function bizSettleRound(){
+ BIZ.busy=true;const mood=BIZ.nextMood||BIZ_MOODS[Math.floor(Math.random()*BIZ_MOODS.length)];BIZ.market=mood;BIZ.nextMood=null;bizRender();
+ setTimeout(()=>{
+  if(!BIZ)return;
+  BIZ.players.forEach(p=>{const c=p.company;const branches=(c.properties||[]).filter(i=>BIZ.board.tiles[i]?.business).length;const sales=90+c.product*55+c.brand*34+c.employees.reduce((s,e)=>s+e.revenue,0)+(c.manager?72:0)+branches*105;const wage=c.employees.reduce((s,e)=>s+e.wage,0)+(c.manager?55:0)+30;const boost=c.research?1.22:1;const revenue=Math.round(sales*mood.mult*boost);const expense=wage;const profit=revenue-expense;c.lastProfit=profit;c.research=0;if(profit>=0){const debtPaid=Math.min(c.debt||0,profit);c.debt=(c.debt||0)-debtPaid;c.cash+=profit-debtPaid}else{const shortfall=-profit,paid=Math.min(c.cash,shortfall);c.cash-=paid;c.debt=(c.debt||0)+(shortfall-paid)}c.cumProfit+=profit;const debtNote=c.debt?" · utang perusahaan "+bizMoney(c.debt):"";bizLog(`${p.name} · ${c.name}: omzet ${bizMoney(revenue)} (termasuk ${branches} cabang) − biaya operasi ${bizMoney(expense)} = laba ${bizMoney(profit)}${debtNote}.`)});
+  BIZ.players.forEach(p=>p.company.offers=p.company.offers.filter(o=>{if(o.left<=0)return false;if(o.expires<=BIZ.round){bizLog(`⏳ Penawaran saham ${p.company.name} berakhir; ${o.left} lembar dikembalikan.`);return false}return true}));
+  BIZ.players.forEach(p=>p.company.price=bizPrice(p.company));
+  bizLog(`${mood.icon} Siklus pasar selesai: ${mood.name}. Harga saham diperbarui sesuai valuasi.`);
+  if(BIZ.round>=BIZ_MAX_ROUNDS){BIZ.finished=true;const ranks=BIZ.players.map((p,i)=>({i,v:bizWealth(p)})).sort((a,b)=>b.v-a.v);BIZ.winner=ranks[0].i;bizLog(`🏆 ${BIZ.players[BIZ.winner].name} menjadi juara CEO Showdown dengan ${bizMoney(ranks[0].v)}.`);BIZ.busy=false;bizRender();return}
+  BIZ.round++;BIZ.turn=0;BIZ.rolled=false;BIZ.rolling=false;BIZ.dice=null;BIZ.landing=null;BIZ.market=null;BIZ.busy=false;bizLog(`🔔 Ronde ${BIZ.round} dimulai. Lempar dadu, kelola aset, lalu analisis kas, saham, dan tim.`);bizRender();
+ },650);
+}
+async function bizBotAct(){
+ const p=bizCurrent();if(!p||!p.isBot||BIZ.busy||BIZ.finished)return;
+ BIZ.busy=true;bizRender();await bizDiceWait(300);if(!BIZ)return;BIZ.busy=false;
+ if(!BIZ.rolled){await bizAnimateRoll(p,true);if(!BIZ)return;const t=BIZ.board.tiles[p.position],c=p.company;if(['prop','station','util'].includes(t.type)&&t.owner==null&&c.cash>=t.price&&Math.random()<.72){c.cash-=t.price;t.owner=p.id;t.houseLevel=0;t.business=false;c.properties.push(p.position);BIZ.selectedTile=p.position;bizLog(`🤖 ${p.name} membeli ${t.name} untuk ${c.name} seharga ${bizMoney(t.price)}.`)}}
+ BIZ.busy=false;const c=p.company;let action='pass';
+ const offers=[];BIZ.players.forEach((q,i)=>q.company.offers.forEach((o,j)=>{if(i!==p.id&&o.left>0&&o.price<=20&&p.cash>=o.price*5)offers.push({i,j,o,score:bizCompanyValue(q.company)/q.company.shares+q.company.product*1.5+Math.random()*4})}));
+ if(offers.length&&p.cash>450&&Math.random()<.22){offers.sort((a,b)=>b.score-a.score);const o=offers[0],qty=Math.min(o.o.left,Math.max(1,Math.min(5,Math.floor(p.cash/o.o.price))));if(qty){const target=BIZ.players[o.i].company;p.cash-=qty*o.o.price;target.cash+=qty*o.o.price;p.holdings[o.i]+=qty;target.shares+=qty;o.o.left-=qty;bizLog(`🤖 ${p.name} berinvestasi ${bizMoney(qty*o.o.price)} pada ${target.name}.`);action='buy'}}
+ if(action==='pass'&&c.cash<260&&c.shares+bizReserved(c)<=220){const qty=Math.min(20,250-c.shares-bizReserved(c));if(qty>=10){c.offers.push({left:qty,price:bizPrice(c),expires:BIZ.round+3});bizLog(`🤖 ${p.name} menerbitkan ${qty} saham untuk modal perusahaan.`);action='issue'}}
+ if(action==='pass'&&c.cash>=180&&c.product<5&&Math.random()<.48){c.cash-=180;c.product++;bizLog(`🤖 ${p.name} meningkatkan produk ${c.name}.`);action='product'}
+ if(action==='pass'&&c.cash>=155&&c.employees.length<3&&Math.random()<.42){const role=Math.random()<.65?'sales':'engineer',r=BIZ_ROLES[role];c.cash-=r.cost;c.employees.push({...r,role});bizLog(`🤖 ${p.name} merekrut ${r.name}.`);action='hire'}
+ if(action==='pass'&&c.cash>=125&&Math.random()<.52){c.cash-=125;c.brand++;bizLog(`🤖 ${p.name} menjalankan kampanye merek ${c.name}.`);action='marketing'}
+ if(action==='pass'&&c.cash>=300&&!c.manager&&Math.random()<.45){c.cash-=300;c.manager=true;bizLog(`🤖 ${p.name} merekrut manajer profesional.`);action='manager'}
+ if(action==='pass'&&c.cash>=90&&Math.random()<.3){c.cash-=90;c.research++;bizLog(`🤖 ${p.name} mendanai riset pasar.`);action='research'}
+ if(action==='pass'&&c.cash>=180&&c.product<6){c.cash-=180;c.product++;bizLog(`🤖 ${p.name} memilih mengembangkan produk.`);action='product'}
+ if(action==='pass')bizLog(`🤖 ${p.name} menyimpan modal dan melewati aksi.`);
+ bizAdvance();
+}
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6501112bdabff78',t:'MTc5NjQ0MjQxNw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6501112bdabff78',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
 </html>
